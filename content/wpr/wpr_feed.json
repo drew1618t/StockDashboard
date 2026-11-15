@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-08T22:31:33.867598+00:00",
+  "generated_at": "2026-11-15T14:44:39.161516+00:00",
   "source_notes": {
     "holdings": "WPR YouTube membership allocation slides supplied by Andrew",
     "date_basis": "Snapshot dates are derived from Andrew's ordering on 2026-08-30: SIMO slide is two weeks old, FIGR slide is one week old, ALAB slide is current.",
@@ -3941,6 +3941,283 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "g1CB842sjSA",
+      "date": "2026-11-15",
+      "title": "WPR's Promising New Growth Stocks - EPISODE 9",
+      "url": "https://www.youtube.com/watch?v=g1CB842sjSA",
+      "has_report": true,
+      "source_dir": "2026-11-15_g1CB842sjSA",
+      "report_path": "transcripts/2026-11-15_g1CB842sjSA/report.md",
+      "transcript_path": "transcripts/2026-11-15_g1CB842sjSA/transcript.md",
+      "evidence_path": "transcripts/2026-11-15_g1CB842sjSA/evidence.md",
+      "disclosed_decisions": [
+        {
+          "ticker": "ALAB",
+          "company": "Astera Labs",
+          "status": "held_oversized_no_trade",
+          "weight_pct": 21.0,
+          "thesis": "Comfortable as the top allocation after two great reports in a row while the stock is beaten up; cited as a strong reporter the market sold anyway.",
+          "concern": null
+        },
+        {
+          "ticker": "FIGR",
+          "company": "Figure Technology",
+          "status": "held_no_new_thesis",
+          "weight_pct": 17.6,
+          "thesis": "Allocation and non-AI classification only.",
+          "concern": null
+        },
+        {
+          "ticker": "SIMO",
+          "company": "Silicon Motion",
+          "status": "trimmed",
+          "weight_pct": 12.4,
+          "thesis": "Trimmed 1.5% to fund new names. Revenue guide a bit lighter than wanted, but the consumer explanation made sense and margins improved significantly; still wants it as a top position.",
+          "concern": null
+        },
+        {
+          "ticker": "LIFE",
+          "company": "Ethos Technologies",
+          "status": "held_no_new_thesis",
+          "weight_pct": 11.0,
+          "thesis": "Allocation and non-AI classification only; weight fell from 12.1% with no disclosed trade.",
+          "concern": null
+        },
+        {
+          "ticker": "DOCN",
+          "company": "DigitalOcean",
+          "status": "added",
+          "weight_pct": 9.8,
+          "thesis": "Added 0.7%, 0.4% and 0.5%: incredible sequential agentic platform metrics; platform growth not directly gated by the supply chain, while acknowledging it is building data center capacity.",
+          "concern": null
+        },
+        {
+          "ticker": "YOU",
+          "company": "Clear Secure",
+          "status": "added",
+          "weight_pct": 4.7,
+          "thesis": "Added 1% in the diversification step away from AI infrastructure.",
+          "concern": null
+        },
+        {
+          "ticker": "NET",
+          "company": "Cloudflare",
+          "status": "added",
+          "weight_pct": 4.7,
+          "thesis": "Added 0.3%, 1.2% and 1%: enthusiastic about agentic platform metrics; has some AI relation but does not trade with AI infrastructure names.",
+          "concern": null
+        },
+        {
+          "ticker": "APP",
+          "company": "AppLovin",
+          "status": "added_trimmed_added",
+          "weight_pct": 4.3,
+          "thesis": "Added 0.8%, trimmed 1% to study Unity competition, then added 1.5%. Fine with it as a larger position; part of the ad tech and gaming resurgence.",
+          "concern": null
+        },
+        {
+          "ticker": "KLIC",
+          "company": "Kulicke & Soffa",
+          "status": "held_awaiting_earnings",
+          "weight_pct": 3.5,
+          "thesis": "Allocation only. Reports next week; Ultra Clean could be an alternative if Kulicke & Soffa does not overperform. Membership post planned November 19.",
+          "concern": null
+        },
+        {
+          "ticker": "U",
+          "company": "Unity Software",
+          "status": "new_position",
+          "weight_pct": 3.4,
+          "thesis": "Started 1%, then added 2.2%. A stock he thought he would never own: new leadership, platform opened to agentic use cases, first GAAP profitable quarter at a 19.5% net margin, Vector revenue +126% and +40% sequentially, profitability growing twice as fast as sales. Valuation 'reasonable, but it's not cheap' at a 9.2 run-rate P/S.",
+          "concern": "Tough competition from AppLovin and Liftoff; old ad platform and studios being wound down."
+        },
+        {
+          "ticker": "PENG",
+          "company": "Penguin Solutions",
+          "status": "held_no_new_thesis",
+          "weight_pct": 2.1,
+          "thesis": "Allocation only.",
+          "concern": null
+        },
+        {
+          "ticker": "LFTO",
+          "company": "Liftoff Mobile",
+          "status": "new_starter_position",
+          "weight_pct": 1.0,
+          "thesis": "Started 1% after its report: strong beat, 61% adjusted EBITDA margin, 37% GAAP net margin, run-rate P/S of four, app-creation tailwinds and over half of demand outside gaming. Waited several quarters after the IPO because of $1.4bn debt.",
+          "concern": "Q4 guide only 5% sequential at the top end; $100k+ customer growth weak; can it compete with Unity and AppLovin."
+        },
+        {
+          "ticker": "VIAV",
+          "company": "VIAVI Solutions",
+          "status": "trimmed",
+          "weight_pct": 0.9,
+          "thesis": "Trimmed 1.9% in the step diversifying away from AI infrastructure; no company-specific reason given.",
+          "concern": null
+        },
+        {
+          "ticker": "ONTO",
+          "company": "Onto Innovation",
+          "status": "trimmed",
+          "weight_pct": 0.9,
+          "thesis": "Trimmed 2.6% then 2.1%. Fairly enthusiastic about the report and likes it long term versus KLA, but frequent supply-chain mentions and a 10% top-end sequential guide after 19% may not surprise the market.",
+          "concern": null
+        },
+        {
+          "ticker": "MKSI",
+          "company": "MKS Inc.",
+          "status": "sold",
+          "weight_pct": null,
+          "thesis": "Trimmed 1% then sold 1.7%. Supply-chain comment, optics-sale wording, weaker comps after the sale, and debt paydown; still thinks it is 'way undervalued'.",
+          "concern": null
+        },
+        {
+          "ticker": "COHR",
+          "company": "Coherent",
+          "status": "bought_and_sold_same_week_top_of_watchlist",
+          "weight_pct": null,
+          "thesis": "Bought 1% and sold it back in the diversification step. Accelerating growth, $43bn market cap heading to $3bn+ quarterly revenue, and a $20bn five-year Photon Link agreement; still bullish and considering adding it back.",
+          "concern": "Gross margin low for its scale; slow path to 45%; OCS competition with Lumentum unresolved."
+        },
+        {
+          "ticker": "UCTT",
+          "company": "Ultra Clean Holdings",
+          "status": "bought_and_sold_same_week_conditional_alternative",
+          "weight_pct": null,
+          "thesis": "Bought 0.5% and sold it back. Met his episode 5 condition with gross margin 16.9% and a path to 20%; $2.2bn market cap at 0.72 run-rate P/S. Second-guessing himself; a possible alternative if Kulicke & Soffa does not overperform.",
+          "concern": "Low-margin business; 61% revenue from two customers."
+        },
+        {
+          "ticker": "CBRS",
+          "company": "Cerebras Systems",
+          "status": "passed_not_owned",
+          "weight_pct": null,
+          "thesis": "Interesting technology, strong guide, $26.1bn RPO and $7.3bn cash, but a 76% GAAP net loss margin is too big to overlook; wants progress toward profitability first.",
+          "concern": null
+        },
+        {
+          "ticker": "5289.TWO",
+          "company": "Innodisk",
+          "status": "sold_foreign",
+          "weight_pct": null,
+          "thesis": "Margins fell from 65% to 49% and sequential net income declined; it was mostly a numbers play.",
+          "concern": null
+        },
+        {
+          "ticker": "000660.KS",
+          "company": "SK hynix",
+          "status": "sold_foreign",
+          "weight_pct": null,
+          "thesis": "Prefers smaller names and worries about a won conversion error.",
+          "concern": null
+        },
+        {
+          "ticker": "2337.TW",
+          "company": "Macronix",
+          "status": "sold_foreign_possible_readd_after_wash_sale_window",
+          "weight_pct": null,
+          "thesis": "Bit shipments down or flat despite strong margins; tax-loss sale, so any re-add would wait to avoid a wash sale.",
+          "concern": null
+        },
+        {
+          "ticker": "TPRO.MI",
+          "company": "Technoprobe",
+          "status": "sold_foreign",
+          "weight_pct": null,
+          "thesis": "Strong quarter but sharply lower sequential revenue guide and FormFactor-like supply constraints.",
+          "concern": null
+        },
+        {
+          "ticker": "8299.TWO",
+          "company": "Phison Electronics",
+          "status": "added_foreign",
+          "weight_pct": null,
+          "thesis": "Added on strong on-prem AI management commentary; details deferred to the monthly summary.",
+          "concern": null
+        },
+        {
+          "ticker": "AVT",
+          "company": "Avnet (captioned ANET)",
+          "status": "previously_bought_and_sold_deferred_to_episode_10",
+          "weight_pct": null,
+          "thesis": "Strong report; started and sold back, matching the November 8 Avnet round trip; discussion deferred to episode 10. Identification follows the November 8 report and is editorial.",
+          "concern": null
+        },
+        {
+          "ticker": "DIOD",
+          "company": "Diodes",
+          "status": "watchlist_top_priority",
+          "weight_pct": null,
+          "thesis": "Great set of numbers; top of his list to check next.",
+          "concern": null
+        },
+        {
+          "ticker": "MPWR",
+          "company": "Monolithic Power Systems",
+          "status": "watchlist_follow_up",
+          "weight_pct": null,
+          "thesis": "Strong numbers; will follow up soon.",
+          "concern": null
+        },
+        {
+          "ticker": "HNGE",
+          "company": "Hinge Health",
+          "status": "watchlist_follow_up",
+          "weight_pct": null,
+          "thesis": "Decent numbers; worth checking the report.",
+          "concern": null
+        },
+        {
+          "ticker": "AAOI",
+          "company": "Applied Optoelectronics",
+          "status": "watchlist_follow_up",
+          "weight_pct": null,
+          "thesis": "Moved back its 2027 target but still interested to check.",
+          "concern": null
+        },
+        {
+          "ticker": "IREN",
+          "company": "IREN (captioned iron)",
+          "status": "watchlist_wait_a_quarter",
+          "weight_pct": null,
+          "thesis": "Market liked the report initially; wants another quarter before a deep dive.",
+          "concern": null
+        },
+        {
+          "ticker": "NBIS",
+          "company": "Nebius (captioned Nebus)",
+          "status": "watchlist_not_urgent",
+          "weight_pct": null,
+          "thesis": "Strong quarter but lowered or changed guidance; not urgent.",
+          "concern": null
+        },
+        {
+          "ticker": "KMT",
+          "company": "Kennametal (captioned can metal)",
+          "status": "passed_not_owned",
+          "weight_pct": null,
+          "thesis": "Good quarter but flattish guide and tungsten-price dependence.",
+          "concern": null
+        },
+        {
+          "ticker": "PTRN",
+          "company": "Pattern Group",
+          "status": "passed_not_urgent",
+          "weight_pct": null,
+          "thesis": "Former top holding posted average numbers; not enough for urgent investigation.",
+          "concern": null
+        },
+        {
+          "ticker": "ACMR",
+          "company": "ACM Research",
+          "status": "passed_not_owned",
+          "weight_pct": null,
+          "thesis": "No standouts in reported metrics.",
+          "concern": null
+        }
+      ]
+    },
     {
       "video_id": "Go2UN72-22Y",
       "date": "2026-11-08",
