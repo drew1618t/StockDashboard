@@ -16,6 +16,7 @@ data/private-investments/
 data/live-portfolio-snapshot.json
 data/transactions/
 data/friday-log/
+data/writing-reviews/
 
 # Local agent/browser workspaces and generated exports
 .codex-remote-attachments/
@@ -31,3 +32,11 @@ data/e919b8f1-e686-4234-a6c6-7ef82a9b7400.pdf
 
 # Family-only pages copied to the server, served by /projects routes
 data/private-pages/
+
+# Deep-dive reports are deployed straight to the Pi by WPR's publish_deep_dive.py
+# (with its own backups); the Pi copy is authoritative, so git does not track it.
+content/ai-research/
+
+# Pi-side runtime backups and manual run logs
+data/*.bak-*
+*.manual.log

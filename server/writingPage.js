@@ -50,6 +50,14 @@ function markdownToHtml(md) {
   for (const line of lines) {
     const trimmed = line.trim();
 
+    // Preserve manuscript scene breaks instead of interpreting their stars as italics.
+    if (/^(?:\*\s*){3,}$/.test(trimmed) || /^(?:-\s*){3,}$/.test(trimmed)) {
+      flushQuote();
+      flushPara();
+      blocks.push('<hr class="rule">');
+      continue;
+    }
+
     // Heading
     if (trimmed.startsWith('## ')) {
       flushQuote();
@@ -119,6 +127,7 @@ function renderWritingPage(user, articles, focusArticle, analytics) {
     <a href="/dashboard">Dashboard</a>
     <a href="/writing" class="active" id="nav-writing" onclick="showView('reading'); return false;">Writing</a>
     ${canCompose ? '<a href="/writing/analytics" class="' + (analytics ? 'active' : '') + '" style="' + (analytics ? 'color:#C8102E' : '') + '">Analytics</a>' : ''}
+    ${canCompose ? '<a href="/writing/review">Private reviews</a>' : ''}
     ${canCompose ? '<a href="#" class="new-writing" id="nav-new" onclick="showView(\'compose\'); return false;">+ New</a>' : ''}
   </nav>
 </header>
@@ -215,6 +224,7 @@ function renderWritingPage(user, articles, focusArticle, analytics) {
 
   <!-- ═══ READING VIEW ═══ -->
   <section id="reading-view">
+    ${!analytics && !focusArticle ? `<nav aria-label="Writing sections" style="display:flex;gap:24px;flex-wrap:wrap;margin-bottom:32px;font-size:16px"><a href="/writing" aria-current="page">Drew's Writing</a><a href="/writing/ai-research">AI Research Reports</a></nav><h2 style="margin-bottom:24px">Drew's Writing</h2>` : ''}
     ${analytics ? renderAnalyticsView(analytics) : focusArticle ? renderFullArticle(focusArticle, articles, canCompose) : renderArticleList(articles)}
   </section>
 

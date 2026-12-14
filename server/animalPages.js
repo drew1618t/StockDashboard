@@ -62,7 +62,7 @@ function renderAnimalsPage(user) {
         <a class="section-card" href="/family/animals/pets">
           <span class="section-icon">Pets</span>
           <strong>Pets</strong>
-          <span>Dogs, cats, preventatives, notes, weights, and photos.</span>
+          <span>Pet care, preventatives, notes, weights, and photos.</span>
         </a>
         <a class="section-card" href="/family/animals/pigeons">
           <span class="section-icon">Pigeons</span>

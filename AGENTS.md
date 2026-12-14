@@ -12,4 +12,5 @@
 - This is a no-build CommonJS Node/Express application.
 - Keep routes under `server/routes`, data behavior in stores/services, and browser assets under `public`.
 - Run `npm test` and `git diff --check` after changes.
+- To run the app locally, use `npm run dev` (`local.js`). It skips Cloudflare Access and signs you in as a family user. Do not use `npm start` locally: it fails without the Cloudflare env vars.
 - Preserve unrelated local and runtime-data changes when the worktree is dirty.

@@ -160,7 +160,7 @@ function createPetRoutes(options = {}) {
   router.post('/animals/pets/pets/:id/weights', (req, res) => {
     if (!getPetStore().getPetById(req.params.id)) return res.status(404).json({ error: 'Pet not found' });
     const weight = getPetStore().addPetWeight(req.params.id, req.body);
-    if (!weight) return res.status(400).json({ error: 'Valid date and positive pound weight are required' });
+    if (!weight) return res.status(400).json({ error: 'Valid date and positive weight in grams or pounds are required' });
     res.status(201).json(weight);
   });
 

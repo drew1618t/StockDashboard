@@ -22,6 +22,7 @@ const { createRequestRoutes } = require('./routes/requestRoutes');
 const { createStaticPageRoutes } = require('./routes/staticPageRoutes');
 const { createWritingRoutes } = require('./routes/writingRoutes');
 const { createWprRoutes } = require('./routes/wprRoutes');
+const { createAiResearchRoutes } = require('./routes/aiResearchRoutes');
 
 function createApp(options = {}) {
   const app = express();
@@ -37,6 +38,8 @@ function createApp(options = {}) {
   app.use(compression());
   app.use(express.json());
   app.use(options.securityHeaders || securityHeaders);
+
+  app.use(createAiResearchRoutes(deps));
 
   app.use(accessAuth);
   app.use(authErrorMiddleware);

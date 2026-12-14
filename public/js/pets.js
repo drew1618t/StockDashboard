@@ -179,6 +179,7 @@ const PetsApp = {
       <label>Type <select name="animal_type">
         <option value="dog"${pet.animal_type === 'dog' || !pet.animal_type ? ' selected' : ''}>Dog</option>
         <option value="cat"${pet.animal_type === 'cat' ? ' selected' : ''}>Cat</option>
+        <option value="possum"${pet.animal_type === 'possum' ? ' selected' : ''}>Possum</option>
         <option value="other"${pet.animal_type === 'other' ? ' selected' : ''}>Other</option>
       </select></label>
       <label>Breed <input name="breed" value="${this.esc(pet.breed || '')}"></label>
@@ -301,7 +302,7 @@ const PetsApp = {
       </form>
       <div class="section-head"><div><h3>Notes</h3><p>Keep dated notes over time.</p></div></div>
       ${this.renderNoteTracker()}
-      <div class="section-head"><div><h3>Weight</h3><p>Track pound changes over time.</p></div></div>
+      <div class="section-head"><div><h3>Weight</h3><p>Track weight changes over time.</p></div></div>
       ${this.renderWeightTracker()}
       <div class="section-head"><div><h3>Meds and preventatives</h3><p>Daily courses and recurring interval medicine.</p></div></div>
       ${this.medicationForm()}
@@ -345,13 +346,26 @@ const PetsApp = {
       </section>`;
   },
 
+  // Keep possum entries in grams throughout growth; existing pets use pounds.
+  weightUnit() {
+    return this.state.currentPet?.animal_type === 'possum' ? 'g' : 'lb';
+  },
+
+  // Convert only for display, retaining full precision in stored weights.
+  displayWeight(weight) {
+    const pounds = Number(weight.weight_lbs);
+    return this.weightUnit() === 'g' ? Number((pounds * 453.59237).toFixed(3)) : pounds;
+  },
+
+  // Render the existing weight tracker in the current pet's unit.
   renderWeightTracker() {
+    const unit = this.weightUnit();
     const weights = (this.state.currentPet && this.state.currentPet.weights) || [];
     const latest = weights.length ? weights[weights.length - 1] : null;
-    const helper = latest ? `<p class="muted small">Latest: ${this.esc(latest.weight_lbs)} lb on ${this.esc(latest.weight_date)}</p>` : '<p class="muted small">Add a weight to start a trend.</p>';
+    const helper = latest ? `<p class="muted small">Latest: ${this.esc(this.displayWeight(latest))} ${unit} on ${this.esc(latest.weight_date)}</p>` : '<p class="muted small">Add a weight to start a trend.</p>';
     const rows = weights.length ? weights.slice().reverse().map(weight => `
       <div class="weight-row">
-        <div><strong>${this.esc(weight.weight_lbs)} lb</strong> <span class="muted small">${this.esc(weight.weight_date)}</span></div>
+        <div><strong>${this.esc(this.displayWeight(weight))} ${unit}</strong> <span class="muted small">${this.esc(weight.weight_date)}</span></div>
         <button class="danger" type="button" data-action="delete-weight" data-weight-id="${Number(weight.id)}">Delete</button>
       </div>`).join('') : '<div class="panel muted">No weights yet.</div>';
     return `
@@ -360,7 +374,7 @@ const PetsApp = {
         ${helper}
         <form class="form-grid" data-form="add-weight">
           <label>Date <input type="date" name="weight_date" value="${this.today()}" required></label>
-          <label>Pounds <input type="number" step="0.1" min="0.1" name="weight_lbs" required></label>
+          <label>${unit === 'g' ? 'Grams' : 'Pounds'} <input type="number" step="0.1" min="0.1" name="${unit === 'g' ? 'weight_grams' : 'weight_lbs'}" required></label>
           <div class="form-actions span-full"><button class="primary" type="submit">Add weight</button></div>
         </form>
         <div class="weight-list">${rows}</div>
@@ -652,7 +666,9 @@ const PetsApp = {
     await this.refreshAfterDetailChange();
   },
 
+  // Plot history and label the axis using the same unit as weight entry.
   renderWeightChart(weights) {
+    const unit = this.weightUnit();
     if (this.state.weightChart) {
       this.state.weightChart.destroy();
       this.state.weightChart = null;
@@ -666,8 +682,8 @@ const PetsApp = {
       data: {
         labels: weights.map(weight => weight.weight_date),
         datasets: [{
-          label: 'Weight (lb)',
-          data: weights.map(weight => Number(weight.weight_lbs)),
+          label: `Weight (${unit})`,
+          data: weights.map(weight => this.displayWeight(weight)),
           borderColor: lineColor,
           backgroundColor: `${lineColor}22`,
           pointBackgroundColor: lineColor,
@@ -683,7 +699,7 @@ const PetsApp = {
         maintainAspectRatio: false,
         plugins: { legend: { display: false } },
         scales: {
-          y: { beginAtZero: false, ticks: { callback: value => `${value} lb` } },
+          y: { beginAtZero: false, ticks: { callback: value => `${value} ${unit}` } },
         },
       },
     });

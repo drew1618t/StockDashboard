@@ -32,7 +32,7 @@ function renderPetsPage(user) {
     <header>
       <div class="eyebrow">Family Pets</div>
       <h1>Pets</h1>
-      <p class="lead">Medicine, preventatives, notes, weights, and photos for cats and dogs.</p>
+      <p class="lead">Medicine, preventatives, notes, weights, and photos for your pets.</p>
     </header>
 
     <section class="summary-grid" id="pet-summary-grid"></section>
@@ -65,6 +65,7 @@ function renderPetsPage(user) {
           <option value="">All types</option>
           <option value="dog">Dog</option>
           <option value="cat">Cat</option>
+          <option value="possum">Possum</option>
           <option value="other">Other</option>
         </select></label>
         <label>Status <select id="pet-status-filter">

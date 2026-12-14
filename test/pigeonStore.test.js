@@ -479,3 +479,42 @@ test('pigeon import migrates old birds, medications, logs, and defaults room to 
     cleanupTempDir(dir);
   }
 });
+
+
+test('leg bands migrate existing birds and preserve identifiers through edits and reopening', () => {
+  const dir = makeTempDir();
+  const dbPath = path.join(dir, 'pigeons.db');
+  let store = createPigeonStore({ dbPath });
+  try {
+    const existing = store.createBird({ name: 'Resident', status: 'permanent_resident' });
+    // Recreate the pre-band schema without changing existing bird data.
+    for (const field of ['left_band_color', 'left_band_number', 'right_band_color', 'right_band_number']) {
+      store.db.exec(`ALTER TABLE pigeon_birds DROP COLUMN ${field}`);
+    }
+    store.close();
+    store = createPigeonStore({ dbPath });
+    assert.equal(store.getBirdById(existing.id).name, 'Resident');
+    assert.equal(store.getBirdById(existing.id).left_band_number, null);
+    store.updateBird(existing.id, { left_band_color: ' Blue ', left_band_number: '012' });
+    store.updateBird(existing.id, { notes: 'Keep band details' });
+    const added = store.createBird({
+      name: 'New resident', status: 'permanent_resident',
+      left_band_color: 'Green', left_band_number: '007',
+      right_band_color: 'Yellow', right_band_number: '098',
+    });
+    store.close();
+    store = createPigeonStore({ dbPath });
+    assert.equal(store.getBirdById(existing.id).left_band_color, 'Blue');
+    assert.equal(store.getBirdById(existing.id).left_band_number, '012');
+    assert.equal(store.getBirdById(added.id).left_band_number, '007');
+    assert.equal(store.getBirdById(added.id).right_band_color, 'Yellow');
+    assert.equal(store.getBirdById(added.id).right_band_number, '098');
+    const cleared = store.updateBird(added.id, { right_band_color: '', right_band_number: '' });
+    assert.equal(cleared.right_band_color, null);
+    assert.equal(cleared.right_band_number, null);
+    assert.equal(cleared.left_band_number, '007');
+  } finally {
+    store.close();
+    cleanupTempDir(dir);
+  }
+});

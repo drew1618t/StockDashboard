@@ -7,7 +7,10 @@ const ACTIVE_CARE_STATUSES = ['active', 'critical', 'ready_for_release', 'perman
 
 let singletonStore = null;
 
+/** Create the folder that will hold the SQLite file, if it does not exist yet. */
 function ensureDir(filePath) {
+  // SQLite's in-memory database has no folder; mkdir(':memory:') fails on Windows.
+  if (filePath === ':memory:') return;
   const dir = path.extname(filePath) ? path.dirname(filePath) : filePath;
   if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
 }
@@ -170,6 +173,10 @@ class PigeonStore {
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         case_number TEXT UNIQUE NOT NULL,
         name TEXT,
+        left_band_color TEXT,
+        left_band_number TEXT,
+        right_band_color TEXT,
+        right_band_number TEXT,
         species TEXT NOT NULL DEFAULT 'Unknown',
         sex TEXT NOT NULL DEFAULT 'unknown',
         intake_date TEXT NOT NULL,
@@ -269,6 +276,10 @@ class PigeonStore {
     `);
 
     // Migrations for existing DBs
+    const birdColumns = new Set(this.db.prepare("PRAGMA table_info(pigeon_birds)").all().map(column => column.name));
+    for (const field of ['left_band_color', 'left_band_number', 'right_band_color', 'right_band_number']) {
+      if (!birdColumns.has(field)) this.db.exec(`ALTER TABLE pigeon_birds ADD COLUMN ${field} TEXT`);
+    }
     try { this.db.exec(`ALTER TABLE pigeon_birds ADD COLUMN sex TEXT NOT NULL DEFAULT 'unknown'`); } catch (_) {}
     try { this.db.exec(`ALTER TABLE pigeon_medications ADD COLUMN out_of_stock INTEGER DEFAULT 0`); } catch (_) {}
     try { this.db.exec(`ALTER TABLE pigeon_medication_logs ADD COLUMN skipped INTEGER DEFAULT 0`); } catch (_) {}
@@ -358,9 +369,10 @@ class PigeonStore {
       INSERT INTO pigeon_birds (
         case_number, name, species, sex, intake_date, location_found, current_location_id,
         initial_condition, initial_weight, status, release_date, death_date, death_cause,
-        notes, breathing, hydration, weight_assessment, injury_type, alert_level
+        notes, breathing, hydration, weight_assessment, injury_type, alert_level,
+        left_band_color, left_band_number, right_band_color, right_band_number
       )
-      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     `).run(
       caseNumber,
       normalizeText(input.name),
@@ -380,7 +392,11 @@ class PigeonStore {
       normalizeText(input.hydration),
       normalizeText(input.weight_assessment),
       normalizeText(input.injury_type),
-      normalizeText(input.alert_level)
+      normalizeText(input.alert_level),
+      normalizeText(input.left_band_color),
+      normalizeText(input.left_band_number),
+      normalizeText(input.right_band_color),
+      normalizeText(input.right_band_number)
     );
 
     return this.getBirdById(result.lastInsertRowid);
@@ -395,6 +411,7 @@ class PigeonStore {
       'initial_weight', 'status', 'release_date', 'death_date', 'death_cause',
       'notes', 'breathing', 'hydration', 'weight_assessment', 'injury_type',
       'alert_level', 'current_location_id',
+      'left_band_color', 'left_band_number', 'right_band_color', 'right_band_number',
     ];
     const sets = [];
     const values = [];
@@ -407,6 +424,7 @@ class PigeonStore {
       if (updates[field] !== undefined) {
         sets.push(`${field} = ?`);
         if (field === 'initial_weight') values.push(parseFloatOrNull(updates[field]));
+        else if (field.includes('_band_')) values.push(normalizeText(updates[field]));
         else if (field === 'sex') values.push(normalizeSex(updates[field]));
         else values.push(updates[field]);
       }

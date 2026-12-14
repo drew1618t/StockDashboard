@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Concept 2: Workbench | WoW Forever</title>
+<style>
+:root{--bg:#000;--fg:#fff;--muted:#9aa8aa;--mint:#b5efd5;--gold:#e8c78c;--red:#f0a3a3;--line:#24363a;--sans:Manrope,Inter,Arial,sans-serif;--serif:Newsreader,Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:13px/1.45 var(--sans)}
+a{color:var(--mint)}
+button,input,select{font:inherit;color:inherit}
+.app{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+aside{border-right:1px solid var(--line);padding:22px 20px;position:sticky;top:0;height:100vh;overflow:auto}
+.crumb{font-size:11px;color:var(--muted);margin:0 0 14px}
+.crumb a{color:var(--muted);text-decoration:none}
+aside h1{font:400 30px/1.05 var(--serif);margin:0 0 4px}
+aside .when{color:var(--muted);font-size:12px;margin:0 0 20px}
+.nav a{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--line);color:var(--fg);text-decoration:none}
+.nav a span{color:var(--muted);font-size:11px}
+.nav a.on{color:var(--mint)}
+.nav a.soon{color:var(--muted);pointer-events:none}
+.check{margin-top:26px}
+.lab{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.check select,.check input{width:100%;background:#000;border:0;border-bottom:1px solid var(--line);padding:6px 0;margin-bottom:8px}
+.check input:focus,.check select:focus{outline:none;border-color:var(--mint)}
+.verdict{min-height:64px;padding-top:6px}
+.verdict b{display:block;font:400 26px/1.1 var(--serif)}
+.verdict.buy b{color:var(--mint)}.verdict.skip b{color:var(--red)}
+.verdict p{margin:4px 0 0;color:var(--muted);font-size:12px}
+main{padding:22px 32px 80px;max-width:1100px}
+.head{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}
+.head h2{font:400 30px/1.1 var(--serif);margin:0}
+.head .opts{display:flex;gap:14px;margin-left:auto;align-items:center;color:var(--muted)}
+.t{background:none;border:0;padding:2px 0;color:var(--muted);cursor:pointer;border-bottom:1px solid transparent}
+.t.on{color:var(--fg);border-color:var(--mint)}
+.cols{columns:2 420px;column-gap:40px;margin-top:6px}
+section{break-inside:avoid;padding-top:16px}
+section h3{display:flex;justify-content:space-between;font:600 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 4px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+section h3 span{color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400}
+.row{display:grid;grid-template-columns:1fr auto;column-gap:12px;padding:6px 0;border-bottom:1px solid #111}
+.row .m{font-weight:600}
+.row .p{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.row .p b{color:var(--mint)}
+.row .p span{color:var(--muted);font-size:11px;margin-left:6px}
+.row .r{grid-column:1/-1;color:var(--muted);font-size:11.5px}
+.row .r i{font-style:normal;color:#c9d3d4}
+.landing p{color:var(--muted);max-width:560px}
+.top5{margin-top:18px}
+@media (max-width:820px){
+  .app{grid-template-columns:1fr}
+  aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}
+  main{padding:16px 14px 60px}
+  .head .opts{margin-left:0}
+}
+</style>
+</head>
+<body>
+<div class="app">
+<aside>
+  <p class="crumb"><a href="#">Projects</a> / WoW Forever</p>
+  <h1>WoW Forever</h1>
+  <p class="when">Launch Nov 4, 3 pm PT &middot; beta data</p>
+  <div class="nav">
+    <a href="#" data-v="home">Overview<span>&nbsp;</span></a>
+    <a href="#">Leveling route<span>Paladin 1&ndash;60</span></a>
+    <a href="#" data-v="be" class="on">Vendor break-even<span id="navcount"></span></a>
+    <a class="soon">Bags and patterns<span>soon</span></a>
+    <a class="soon">Waylaid crates<span>soon</span></a>
+  </div>
+  <div class="check">
+    <p class="lab">Price check</p>
+    <select id="mat"></select>
+    <input id="price" inputmode="decimal" placeholder="AH price, e.g. 18c or 1s 20c">
+    <div class="verdict" id="verdict"></div>
+  </div>
+</aside>
+
+<main>
+  <div id="home" class="landing" hidden>
+    <div class="head"><h2>Overview</h2></div>
+    <p>Undead Paladin gathers and levels. Undead Mage follows to the Undercity, then runs the Orgrimmar AH. Buy below the floors, sell above them.</p>
+    <div class="top5" id="top5"></div>
+  </div>
+  <div id="be">
+    <div class="head">
+      <h2>Vendor break-even</h2>
+      <div class="opts">
+        <button class="t on" data-cap="75">Skill &le;75</button><button class="t" data-cap="300">Any skill</button>
+        <span>&middot;</span>
+        <button class="t on" data-c="1">With cooking</button>
+      </div>
+    </div>
+    <div class="cols" id="cols"></div>
+  </div>
+</main>
+</div>
+
+<script>
+const DATA = [{"item": "Bolt of Linen Cloth", "own": 40, "be": 57, "chain": "3 Bolt of Linen Cloth -> Linen Bag (Tailoring 1)", "skill": 1, "learn": "Trainer", "profs": ["Tailoring"]}, {"item": "Bolt of Woolen Cloth", "own": 100, "be": 137, "chain": "5 Bolt of Woolen Cloth -> Colorful Kilt (Tailoring 70)", "skill": 70, "learn": "Drop, quest or Alliance vendor", "profs": ["Tailoring"]}, {"item": "Chunk of Boar Meat", "own": 3, "be": 6, "chain": "1 Chunk of Boar Meat -> Roasted Boar Meat (Cooking 1)", "skill": 1, "learn": "Trainer", "profs": ["Cooking"]}, {"item": "Copper Bar", "own": 10, "be": 24, "chain": "1 Copper Bar -> Copper Rod (Blacksmithing 1)", "skill": 1, "learn": "Trainer", "profs": ["Blacksmithing"]}, {"item": "Copper Ore", "own": 5, "be": 24, "chain": "1 Copper Ore -> Copper Bar (Mining 1) -> Copper Rod (Blacksmithing 1)", "skill": 1, "learn": "Copper Bar: Trainer / Copper Rod: Trainer", "profs": ["Blacksmithing", "Mining"]}, {"item": "Coyote Meat", "own": 10, "be": 20, "chain": "1 Coyote Meat -> Coyote Steak (Cooking 50)", "skill": 50, "learn": "Trainer", "profs": ["Cooking"]}, {"item": "Crawler Meat", "own": 12, "be": 23, "chain": "1 Crawler Meat -> Crab Cake (Cooking 75)", "skill": 75, "learn": "Trainer", "profs": ["Cooking"]}, {"item": "Goretusk Liver", "own": 15, "be": 23, "chain": "1 Goretusk Liver -> Goretusk Liver Pie (Cooking 50)", "skill": 50, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Lesser Magic Essence", "own": 1, "be": 81, "chain": "2 Lesser Magic Essence -> Greater Magic Wand (Enchanting 70)", "skill": 70, "learn": "Trainer", "profs": ["Enchanting"]}, {"item": "Light Leather", "own": 15, "be": 25, "chain": "7 Light Leather -> Fine Leather Boots (Leatherworking 65)", "skill": 65, "learn": "Drop, quest or Alliance vendor", "profs": ["Leatherworking"]}, {"item": "Linen Cloth", "own": 13, "be": 28, "chain": "2 Linen Cloth -> Bolt of Linen Cloth (Tailoring 1) -> Linen Bag (Tailoring 1)", "skill": 1, "learn": "Bolt of Linen Cloth: Trainer / Linen Bag: Trainer", "profs": ["Tailoring"]}, {"item": "Meaty Bat Wing", "own": 4, "be": 8, "chain": "1 Meaty Bat Wing -> Crispy Bat Wing (Cooking 1)", "skill": 1, "learn": "Abigail Shiel, Tirisfal Glades, 25c", "profs": ["Cooking"]}, {"item": "Peacebloom", "own": 10, "be": 21, "chain": "1 Peacebloom -> Minor Arcane Elixir (Alchemy 1)", "skill": 1, "learn": "Trainer", "profs": ["Alchemy"]}, {"item": "Silver Ore", "own": 75, "be": 100, "chain": "1 Silver Ore -> Silver Bar (Mining 75)", "skill": 75, "learn": "Trainer", "profs": ["Mining"]}, {"item": "Silverleaf", "own": 10, "be": 21, "chain": "1 Silverleaf -> Elixir of Minor Force (Alchemy 1)", "skill": 1, "learn": "Trainer", "profs": ["Alchemy"]}, {"item": "Small Egg", "own": 4, "be": 8, "chain": "1 Small Egg -> Gingerbread Cookie (Cooking 1)", "skill": 1, "learn": "Wulmort Jinglepocket, Ironforge, 25c; Penney Copperpinch, Orgrimmar, 25c", "profs": ["Cooking"]}, {"item": "Small Spider Leg", "own": 3, "be": 10, "chain": "1 Small Spider Leg -> Kaldorei Spider Kabob (Cooking 10)", "skill": 10, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Strider Meat", "own": 9, "be": 13, "chain": "1 Strider Meat -> Strider Stew (Cooking 50)", "skill": 50, "learn": "Tari'qa, The Barrens, 4s 40c", "profs": ["Cooking"]}, {"item": "Stringy Wolf Meat", "own": 4, "be": 8, "chain": "1 Stringy Wolf Meat -> Spiced Wolf Meat (Cooking 10)", "skill": 10, "learn": "Trainer", "profs": ["Cooking"]}, {"item": "Swiftthistle", "own": 15, "be": 25, "chain": "1 Swiftthistle -> Thistle Tea (Cooking 60)", "skill": 60, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Tin Ore", "own": 25, "be": 35, "chain": "1 Tin Ore -> Tin Bar (Mining 65)", "skill": 65, "learn": "Trainer", "profs": ["Mining"]}, {"item": "Wool Cloth", "own": 33, "be": 46, "chain": "3 Wool Cloth -> Bolt of Woolen Cloth (Tailoring 75) -> Colorful Kilt (Tailoring 70)", "skill": 75, "learn": "Bolt of Woolen Cloth: Trainer / Colorful Kilt: Drop, quest or Alliance vendor", "profs": ["Tailoring"]}, {"item": "Big Bear Meat", "own": 45, "be": 85, "chain": "1 Big Bear Meat -> Big Bear Steak (Cooking 110)", "skill": 110, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Boar Ribs", "own": 15, "be": 23, "chain": "1 Boar Ribs -> Dry Pork Ribs (Cooking 80)", "skill": 80, "learn": "Trainer", "profs": ["Cooking"]}, {"item": "Bolt of Mageweave", "own": 1250, "be": 1666, "chain": "2 Bolt of Mageweave -> Black Mageweave Leggings (Tailoring 205)", "skill": 205, "learn": "Trainer", "profs": ["Tailoring"]}, {"item": "Bronze Bar", "own": 50, "be": 96, "chain": "6 Bronze Bar -> Rough Bronze Leggings (Blacksmithing 105)", "skill": 105, "learn": "Trainer", "profs": ["Blacksmithing"]}, {"item": "Buzzard Wing", "own": 181, "be": 260, "chain": "1 Buzzard Wing -> Barbecued Buzzard Wing (Cooking 175)", "skill": 175, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Chunk of Boar Meat", "own": 3, "be": 36, "chain": "2 Chunk of Boar Meat -> Plain Ol' Paletusk (Cooking 185)", "skill": 185, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Clam Meat", "own": 16, "be": 48, "chain": "1 Clam Meat -> Clam Chowder (Cooking 90)", "skill": 90, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Crawler Claw", "own": 11, "be": 23, "chain": "1 Crawler Claw -> Cooked Crab Claw (Cooking 85)", "skill": 85, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Crocolisk Meat", "own": 16, "be": 23, "chain": "1 Crocolisk Meat -> Crocolisk Steak (Cooking 80)", "skill": 80, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Dig Rat", "own": 1, "be": 70, "chain": "1 Dig Rat -> Dig Rat Stew (Cooking 90)", "skill": 90, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Essence of Air", "own": 400, "be": 1000, "chain": "1 Essence of Air -> Essence of Fire (Alchemy 275) -> Essence of Earth (Alchemy 275) -> Essence of Water (Alchemy 275) -> Essence of Undeath (Alchemy 275)", "skill": 275, "learn": "Essence of Fire: Trainer / Essence of Earth: Trainer / Essence of Water: Trainer / Essence of Undeath: Trainer", "profs": ["Alchemy"]}, {"item": "Essence of Earth", "own": 400, "be": 1000, "chain": "1 Essence of Earth -> Essence of Water (Alchemy 275) -> Essence of Undeath (Alchemy 275)", "skill": 275, "learn": "Essence of Water: Trainer / Essence of Undeath: Trainer", "profs": ["Alchemy"]}, {"item": "Essence of Fire", "own": 400, "be": 1000, "chain": "1 Essence of Fire -> Essence of Earth (Alchemy 275) -> Essence of Water (Alchemy 275) -> Essence of Undeath (Alchemy 275)", "skill": 275, "learn": "Essence of Earth: Trainer / Essence of Water: Trainer / Essence of Undeath: Trainer", "profs": ["Alchemy"]}, {"item": "Essence of Water", "own": 400, "be": 1000, "chain": "1 Essence of Water -> Essence of Undeath (Alchemy 275)", "skill": 275, "learn": "Trainer", "profs": ["Alchemy"]}, {"item": "Giant Clam Meat", "own": 71, "be": 272, "chain": "1 Giant Clam Meat -> Giant Clam Scorcho (Cooking 175)", "skill": 175, "learn": "Kelsey Yance, Stranglethorn Vale, 50s", "profs": ["Cooking"]}, {"item": "Gooey Spider Leg", "own": 12, "be": 30, "chain": "2 Gooey Spider Leg -> Gooey Spider Cake (Cooking 110)", "skill": 110, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Heavy Leather", "own": 150, "be": 196, "chain": "9 Heavy Leather -> Green Leather Armor (Leatherworking 130)", "skill": 130, "learn": "George Candarte, Arathi Highlands, 20s, limited (BoP)", "profs": ["Leatherworking"]}, {"item": "Heavy Stone", "own": 60, "be": 150, "chain": "1 Heavy Stone -> Heavy Blasting Powder (Engineering 125)", "skill": 125, "learn": "Trainer", "profs": ["Engineering"]}, {"item": "Heavy Thorium Ore", "own": 375, "be": 1500, "chain": "1 Heavy Thorium Ore -> Heavy Thorium Bar (Mining 300)", "skill": 300, "learn": "Trainer", "profs": ["Mining"]}, {"item": "Iron Bar", "own": 200, "be": 600, "chain": "1 Iron Bar -> Gold Bar (Alchemy 225)", "skill": 225, "learn": "Trainer", "profs": ["Alchemy"]}, {"item": "Iron Ore", "own": 150, "be": 600, "chain": "1 Iron Ore -> Iron Bar (Mining 125) -> Gold Bar (Alchemy 225)", "skill": 225, "learn": "Iron Bar: Trainer / Gold Bar: Trainer", "profs": ["Alchemy", "Mining"]}, {"item": "Lean Wolf Flank", "own": 24, "be": 93, "chain": "1 Lean Wolf Flank -> Lean Wolf Steak (Cooking 125)", "skill": 125, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Lion Meat", "own": 55, "be": 85, "chain": "1 Lion Meat -> Hot Lion Chops (Cooking 125)", "skill": 125, "learn": "Zargh, The Barrens, 18s (BoP)", "profs": ["Cooking"]}, {"item": "Living Essence", "own": 500, "be": 1000, "chain": "1 Living Essence -> Essence of Earth (Alchemy 275) -> Essence of Water (Alchemy 275) -> Essence of Undeath (Alchemy 275)", "skill": 275, "learn": "Essence of Earth: Trainer / Essence of Water: Trainer / Essence of Undeath: Trainer", "profs": ["Alchemy"]}, {"item": "Mageweave Cloth", "own": 250, "be": 400, "chain": "1 Mageweave Cloth -> Mageweave Bandage (First Aid 210)", "skill": 210, "learn": "Balai Lok'Wein, The Barrens, 50s", "profs": ["First Aid"]}, {"item": "Mithril Bar", "own": 400, "be": 1250, "chain": "1 Mithril Bar -> Truesilver Bar (Alchemy 225)", "skill": 225, "learn": "Trainer", "profs": ["Alchemy"]}, {"item": "Mithril Ore", "own": 250, "be": 1250, "chain": "1 Mithril Ore -> Mithril Bar (Mining 175) -> Truesilver Bar (Alchemy 225)", "skill": 225, "learn": "Mithril Bar: Trainer / Truesilver Bar: Trainer", "profs": ["Alchemy", "Mining"]}, {"item": "Murloc Fin", "own": 28, "be": 42, "chain": "2 Murloc Fin -> Murloc Fin Soup (Cooking 90)", "skill": 90, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Mystery Meat", "own": 87, "be": 260, "chain": "1 Mystery Meat -> Carrion Surprise (Cooking 175)", "skill": 175, "learn": "Kireena, Desolace, 50s; Banalash, Swamp of Sorrows, 50s (BoP)", "profs": ["Cooking"]}, {"item": "Pitchblende", "own": 375, "be": 1250, "chain": "2 Pitchblende -> Azerothium Bar (Mining 275)", "skill": 275, "learn": "Trainer", "profs": ["Mining"]}, {"item": "Raptor Egg", "own": 71, "be": 110, "chain": "1 Raptor Egg -> Curiously Tasty Omelet (Cooking 130)", "skill": 130, "learn": "Keena, Arathi Highlands, 16s; Nerrist, Stranglethorn Vale, 16s", "profs": ["Cooking"]}, {"item": "Raptor Flesh", "own": 87, "be": 260, "chain": "1 Raptor Flesh -> Roast Raptor (Cooking 175)", "skill": 175, "learn": "Keena, Arathi Highlands, 50s; Nerrist, Stranglethorn Vale, 50s (BoP)", "profs": ["Cooking"]}, {"item": "Raw Sagefish", "own": 25, "be": 38, "chain": "1 Raw Sagefish -> Smoked Sagefish (Cooking 80)", "skill": 80, "learn": "Xen'to, Orgrimmar, 5s; Tarban Hearthgrain, The Barrens, 5s", "profs": ["Cooking"]}, {"item": "Raw Spinefin Halibut", "own": 160, "be": 200, "chain": "1 Raw Spinefin Halibut -> Spinefin Halibut (Cooking 210)", "skill": 210, "learn": "Trainer", "profs": ["Cooking"]}, {"item": "Red Wolf Meat", "own": 87, "be": 272, "chain": "1 Red Wolf Meat -> Hot Wolf Ribs (Cooking 175)", "skill": 175, "learn": "Sheendra Tallgrass, Feralas, 50s (BoP)", "profs": ["Cooking"]}, {"item": "Runecloth", "own": 400, "be": 500, "chain": "1 Runecloth -> Runecloth Bandage (First Aid 260)", "skill": 260, "learn": "Trainer", "profs": ["First Aid"]}, {"item": "Silk Cloth", "own": 150, "be": 200, "chain": "1 Silk Cloth -> Silk Bandage (First Aid 150)", "skill": 150, "learn": "Trainer", "profs": ["First Aid"]}, {"item": "Solid Stone", "own": 100, "be": 125, "chain": "2 Solid Stone -> Solid Blasting Powder (Engineering 175)", "skill": 175, "learn": "Trainer", "profs": ["Engineering"]}, {"item": "Soul Dust", "own": 1, "be": 60, "chain": "1 Soul Dust -> Minor Mana Oil (Enchanting 150)", "skill": 150, "learn": "Kithas, Orgrimmar, 30s; Nata Dawnstrider, Thunder Bluff, 30s", "profs": ["Enchanting"]}, {"item": "Stag Meat", "own": 30, "be": 87, "chain": "1 Stag Meat -> Lean Venison (Cooking 110)", "skill": 110, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Stonescale Eel", "own": 10, "be": 85, "chain": "1 Stonescale Eel -> Stonescale Oil (Alchemy 250)", "skill": 250, "learn": "Trainer", "profs": ["Alchemy"]}, {"item": "Strange Dust", "own": 1, "be": 28, "chain": "4 Strange Dust -> Scroll of Spatial Mending (Enchanting 120)", "skill": 120, "learn": "Drop, quest or Alliance vendor", "profs": ["Enchanting"]}, {"item": "Tangy Clam Meat", "own": 22, "be": 55, "chain": "1 Tangy Clam Meat -> Goblin Deviled Clams (Cooking 125)", "skill": 125, "learn": "Trainer", "profs": ["Cooking"]}, {"item": "Tender Crab Meat", "own": 112, "be": 220, "chain": "1 Tender Crab Meat -> Spiced Chili Crab (Cooking 225)", "skill": 225, "learn": "Uthok, Stranglethorn Vale, 1g 20s; Banalash, Swamp of Sorrows, 1g 20s", "profs": ["Cooking"]}, {"item": "Tender Crocolisk Meat", "own": 25, "be": 70, "chain": "2 Tender Crocolisk Meat -> Heavy Crocolisk Stew (Cooking 150)", "skill": 150, "learn": "Ogg'marr, The Barrens, 20s", "profs": ["Cooking"]}, {"item": "Thick Leather", "own": 300, "be": 479, "chain": "14 Thick Leather -> Nightscape Pants (Leatherworking 235)", "skill": 235, "learn": "Trainer", "profs": ["Leatherworking"]}, {"item": "Thorium Ore", "own": 250, "be": 625, "chain": "1 Thorium Ore -> Thorium Bar (Mining 250) -> Thorium Tube (Engineering 275)", "skill": 275, "learn": "Thorium Bar: Trainer / Thorium Tube: Xizzer Fizzbolt, Winterspring, 1g 60s, limited (BoP)", "profs": ["Engineering", "Mining"]}, {"item": "Thunder Lizard Tail", "own": 28, "be": 85, "chain": "1 Thunder Lizard Tail -> Crispy Lizard Tail (Cooking 100)", "skill": 100, "learn": "Tari'qa, The Barrens, 4s", "profs": ["Cooking"]}, {"item": "Tiger Meat", "own": 87, "be": 285, "chain": "1 Tiger Meat -> Jungle Stew (Cooking 175)", "skill": 175, "learn": "Nerrist, Stranglethorn Vale, 30s (BoP)", "profs": ["Cooking"]}, {"item": "Truesilver Ore", "own": 500, "be": 1250, "chain": "1 Truesilver Ore -> Truesilver Bar (Mining 230)", "skill": 230, "learn": "Trainer", "profs": ["Mining"]}, {"item": "Turtle Meat", "own": 87, "be": 140, "chain": "1 Turtle Meat -> Soothing Turtle Bisque (Cooking 175)", "skill": 175, "learn": "Drop, quest or Alliance vendor", "profs": ["Cooking"]}, {"item": "Vision Dust", "own": 1, "be": 160, "chain": "1 Vision Dust -> Lesser Wizard Oil (Enchanting 200)", "skill": 200, "learn": "Kithas, Orgrimmar, 40s; Nata Dawnstrider, Thunder Bluff, 40s", "profs": ["Enchanting"]}, {"item": "White Spider Meat", "own": 112, "be": 150, "chain": "2 White Spider Meat -> Spider Sausage (Cooking 200)", "skill": 200, "learn": "Trainer", "profs": ["Cooking"]}];
+const money = c => { c = Math.floor(c); const g = Math.floor(c/10000), s = Math.floor(c%10000/100), cc = c%100;
+  return [g&&g+'g', s&&s+'s', (cc||(!g&&!s))&&cc+'c'].filter(Boolean).join(' '); };
+const parse = t => { let c = 0, hit = false; (t||'').replace(/(\d+(?:\.\d+)?)\s*([gsc]?)/gi, (_, n, u) => { hit = true; c += +n * ({g:10000,s:100,c:1}[(u||'c').toLowerCase()]); }); return hit ? c : null; };
+const esc = s => String(s).replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+let cap = 75, cooking = true;
+
+// Best route per material within the cap; grouped under the route's last profession.
+function best(capAt){ const b = {}; DATA.filter(r => r.skill <= capAt).forEach(r => { if (!b[r.item] || r.be > b[r.item].be) b[r.item] = r; }); return b; }
+function render(){
+  const b = Object.values(best(cap)).filter(r => cooking || !r.profs.includes('Cooking'));
+  const groups = {};
+  b.forEach(r => { const m = r.chain.match(/\(([A-Za-z ]+?) \d+\)\s*$/); (groups[m ? m[1] : 'Other'] ||= []).push(r); });
+  const order = Object.keys(groups).sort((a, c) => (a === 'Cooking') - (c === 'Cooking') || groups[c].length - groups[a].length);
+  document.getElementById('cols').innerHTML = order.map(g => `<section><h3>${g}<span>${groups[g].length}</span></h3>${
+    groups[g].sort((a, c) => (c.be - c.own) - (a.be - a.own)).map(r => `<div class="row">
+      <div class="m">${esc(r.item)}</div>
+      <div class="p"><b>${money(r.be)}</b><span>vendor ${money(r.own)}</span></div>
+      <div class="r">${esc(r.chain.split(' -> ').slice(1).join(' → '))} &middot; <i>${esc(r.learn)}</i></div></div>`).join('')}</section>`).join('');
+}
+function fillSelect(){
+  const b = best(300); const sel = document.getElementById('mat');
+  sel.innerHTML = Object.keys(b).sort().map(n => `<option${n==='Linen Cloth'?' selected':''}>${esc(n)}</option>`).join('');
+  document.getElementById('navcount').textContent = Object.keys(b).length;
+}
+function verdict(){
+  const b = best(300)[document.getElementById('mat').value]; const p = parse(document.getElementById('price').value); const v = document.getElementById('verdict');
+  if (!b) return;
+  if (p === null) { v.className = 'verdict'; v.innerHTML = `<b>${money(b.be)}</b><p>Floor via ${esc(b.chain.split(' -> ').pop())}. Skill ${b.skill}.</p>`; return; }
+  const gain = b.be - p;
+  v.className = 'verdict ' + (gain > 0 ? 'buy' : 'skip');
+  v.innerHTML = gain > 0 ? `<b>Buy, +${money(gain)}</b><p>each, via ${esc(b.chain.split(' -> ').pop())}</p>` : `<b>Skip</b><p>${money(-gain)} over the ${money(b.be)} floor</p>`;
+}
+document.querySelectorAll('[data-cap]').forEach(x => x.onclick = () => { cap = +x.dataset.cap; document.querySelectorAll('[data-cap]').forEach(y => y.classList.toggle('on', y === x)); render(); });
+document.querySelector('[data-c]').onclick = e => { cooking = !cooking; e.target.classList.toggle('on', cooking); render(); };
+document.getElementById('mat').onchange = verdict; document.getElementById('price').oninput = verdict;
+document.querySelectorAll('.nav [data-v]').forEach(a => a.onclick = e => { e.preventDefault(); const v = a.dataset.v;
+  document.getElementById('home').hidden = v !== 'home'; document.getElementById('be').hidden = v !== 'be';
+  document.querySelectorAll('.nav a').forEach(x => x.classList.toggle('on', x === a)); });
+const best5 = Object.values(best(75)).filter(r => !r.profs.includes('Cooking')).sort((a,c) => (c.be-c.own)-(a.be-a.own)).slice(0,5);
+document.getElementById('top5').innerHTML = '<p class="lab">Best day-one floors</p>' + best5.map(r => `<div class="row"><div class="m">${esc(r.item)}</div><div class="p"><b>${money(r.be)}</b><span>vendor ${money(r.own)}</span></div></div>`).join('');
+fillSelect(); render(); verdict();
+</script>
+</body>
+</html>

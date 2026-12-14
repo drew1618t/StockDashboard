@@ -9,6 +9,7 @@ const { createRequireAuthor, DEFAULT_AUTHOR_EMAIL } = require('../middleware/req
 const defaultWritingAnalytics = require('../writingAnalytics');
 const { renderArticleExport, renderWritingPage } = require('../writingPage');
 const defaultWritingStore = require('../writingStore');
+const { createWritingReviewRoutes } = require('./writingReviewRoutes');
 
 function createWritingRoutes(options = {}) {
   const writingStore = options.writingStore || defaultWritingStore;
@@ -17,6 +18,7 @@ function createWritingRoutes(options = {}) {
   const requireAuthor = options.requireAuthor || createRequireAuthor(authorEmail);
   const upload = options.upload || multer({ dest: os.tmpdir(), limits: { fileSize: 10 * 1024 * 1024 } });
   const router = express.Router();
+  router.use('/writing/review', createWritingReviewRoutes({ ...options, requireAuthor }));
 
   router.get('/writing', (req, res) => {
     const articles = writingStore.getArticles('published');

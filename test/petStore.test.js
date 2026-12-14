@@ -6,6 +6,35 @@ const path = require('path');
 
 const { createPetStore } = require('../server/petStore');
 
+// Verify tiny gram entries, later growth, persistence, and existing pound entries.
+test('possum weights retain precision from infancy through adulthood', () => {
+  const dir = makeTempDir();
+  const dbPath = path.join(dir, 'pets.db');
+  let store = createPetStore({ dbPath });
+  try {
+    const henry = store.createPet({ name: 'Henry', animal_type: 'possum' });
+    assert.equal(henry.animal_type, 'possum');
+    for (const [date, grams] of [['2026-10-08', 25], ['2026-10-09', 25.1], ['2027-10-08', 5000]]) {
+      const weight = store.addPetWeight(henry.id, { weight_date: date, weight_grams: grams });
+      assert.ok(Math.abs(weight.weight_lbs * 453.59237 - grams) < 1e-9);
+    }
+    for (const grams of [0, -1, '', 'invalid', Infinity]) {
+      assert.equal(store.addPetWeight(henry.id, { weight_date: '2026-10-08', weight_grams: grams }), null);
+    }
+    assert.equal(store.addPetWeight(henry.id, { weight_date: '2026-10-08', weight_grams: 25, weight_lbs: 25 }), null);
+    const dog = store.createPet({ name: 'Dog', animal_type: 'dog' });
+    assert.equal(store.addPetWeight(dog.id, { weight_date: '2026-10-08', weight_lbs: 20 }).weight_lbs, 20);
+    store.close();
+    store = createPetStore({ dbPath });
+    const detail = store.getPetDetail(henry.id);
+    assert.equal(detail.animal_type, 'possum');
+    assert.deepEqual(detail.weights.map(row => Number((row.weight_lbs * 453.59237).toFixed(3))), [25, 25.1, 5000]);
+  } finally {
+    store.close();
+    cleanupTempDir(dir);
+  }
+});
+
 function makeTempDir() {
   return fs.mkdtempSync(path.join(os.tmpdir(), 'pet-store-'));
 }

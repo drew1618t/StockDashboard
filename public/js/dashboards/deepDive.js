@@ -104,6 +104,14 @@ const DeepDiveDashboard = {
 
     container.innerHTML = '';
 
+    // Keep AI research explicitly distinct from the dashboard's existing analysis.
+    // Built here (not in render) so it tracks the currently selected ticker.
+    const researchLink = document.createElement('a');
+    researchLink.href = '/writing/ai-research?ticker=' + encodeURIComponent(ticker);
+    researchLink.textContent = 'AI research reports for ' + ticker;
+    researchLink.style.cssText = 'display:inline-block;margin-bottom:20px;color:#b7d8ff;text-decoration:underline';
+    container.appendChild(researchLink);
+
     // ── Key Metrics Cards ──
     const metricsSection = document.createElement('div');
     metricsSection.className = 'section';

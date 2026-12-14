@@ -16,7 +16,7 @@ const {
 
 const DEFAULT_DB_PATH = path.join(__dirname, '..', 'data', 'pets.db');
 const ACTIVE_PET_STATUSES = ['active'];
-const PET_TYPES = ['dog', 'cat', 'other'];
+const PET_TYPES = ['dog', 'cat', 'possum', 'other'];
 const PET_STATUSES = ['active', 'inactive', 'deceased'];
 const MEDICATION_KINDS = ['medication', 'supplement', 'preventative'];
 const SCHEDULE_TYPES = ['daily_course', 'interval'];
@@ -320,10 +320,15 @@ class PetStore {
     return note;
   }
 
+  // Accept gram entries without rounding the existing pound-based storage.
   addPetWeight(petId, input = {}) {
     if (!this.getPetById(petId)) return null;
     const weightDate = normalizeDateOnly(input.weight_date);
-    const weightLbs = parsePositiveFloat(input.weight_lbs);
+    if (input.weight_grams !== undefined && input.weight_lbs !== undefined) return null;
+    const grams = input.weight_grams !== undefined ? parsePositiveFloat(input.weight_grams) : null;
+    const weightLbs = input.weight_grams !== undefined
+      ? (grams === null ? null : grams / 453.59237)
+      : parsePositiveFloat(input.weight_lbs);
     if (!weightDate || weightLbs === null) return null;
     this.db.prepare(`
       INSERT INTO pet_weight_logs (pet_id, weight_date, weight_lbs)

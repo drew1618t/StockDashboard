@@ -1191,3 +1191,52 @@ img.bird-photo { object-fit: cover; display: block; }
   .dose-row button.undo-dose { width: 33%; min-width: 84px; }
   .section-head { flex-direction: column; align-items: stretch; gap: 6px; }
 }
+
+.leg-bands {
+  min-width: 0;
+  border: 1px solid var(--rule-dark);
+  border-radius: var(--radius);
+  margin: 0;
+  padding: 0;
+}
+.leg-bands summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.leg-bands summary::-webkit-details-marker { display: none; }
+.leg-bands summary::after {
+  content: '';
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  margin-right: 3px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+}
+.leg-bands details[open] > summary::after { transform: translateY(2px) rotate(225deg); }
+.leg-bands details[open] > summary { border-bottom: 1px solid var(--rule); }
+.leg-bands summary:focus-visible { outline: 2px solid var(--forest); outline-offset: 2px; }
+.leg-bands details > p { margin: 12px; }
+.leg-bands .leg-band-grid { padding: 0 12px 12px; }
+.leg-band-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+@media (max-width: 600px) {
+  .leg-band-grid { grid-template-columns: 1fr; }
+}
+
+.bird-save-status { font-size: 0.85rem; font-weight: 600; }
+.bird-save-status[data-state="success"] { color: var(--forest); }
+.bird-save-status[data-state="error"] { color: var(--brick); }

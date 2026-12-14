@@ -397,7 +397,19 @@ const PigeonApp = {
       <label>Injury type <input name="injury_type" value="${this.esc(bird.injury_type || '')}"></label>
       <label>Alert level <input name="alert_level" value="${this.esc(bird.alert_level || '')}"></label>
       <label class="span-3">Initial condition <textarea name="initial_condition">${this.esc(bird.initial_condition || '')}</textarea></label>
-      <label class="span-3">General notes <textarea name="notes">${this.esc(bird.notes || '')}</textarea></label>`;
+      <label class="span-3">General notes <textarea name="notes">${this.esc(bird.notes || '')}</textarea></label>
+      <fieldset class="span-3 leg-bands"${bird.status === 'permanent_resident' ? '' : ' hidden disabled'}>
+        <details>
+          <summary>Leg bands</summary>
+        <p class="muted small">Record colors and three-digit numbers for each leg. For multiple bands, list them in matching order, separated by commas.</p>
+        <div class="leg-band-grid">
+          <label>Left leg colors <input name="left_band_color" value="${this.esc(bird.left_band_color || '')}" placeholder="e.g. blue, green"></label>
+          <label>Left leg numbers <input type="text" name="left_band_number" pattern="[0-9]{3}(, *[0-9]{3})*" title="Enter three-digit numbers, such as 012 or 012, 045." value="${this.esc(bird.left_band_number || '')}" placeholder="e.g. 012, 045"></label>
+          <label>Right leg colors <input name="right_band_color" value="${this.esc(bird.right_band_color || '')}" placeholder="e.g. yellow"></label>
+          <label>Right leg numbers <input type="text" name="right_band_number" pattern="[0-9]{3}(, *[0-9]{3})*" title="Enter three-digit numbers, such as 078." value="${this.esc(bird.right_band_number || '')}" placeholder="e.g. 078"></label>
+        </div>
+        </details>
+      </fieldset>`;
   },
 
   fillBirdForm(containerId, bird = {}) {
@@ -412,7 +424,7 @@ const PigeonApp = {
   formToObject(form) {
     const data = {};
     new FormData(form).forEach((value, key) => {
-      if (value !== '') data[key] = value;
+      if (value !== '' || /^(left|right)_band_(color|number)$/.test(key)) data[key] = value;
     });
     return data;
   },
@@ -488,21 +500,53 @@ const PigeonApp = {
     }
   },
 
+  setBirdSaveStatus(message, state = '') {
+    const status = document.querySelector('[data-bird-save-status]');
+    if (!status) return;
+    status.textContent = message;
+    status.dataset.state = state;
+  },
+
+  birdFormInvalid(event) {
+    const field = event.target;
+    const label = field.closest('label');
+    const name = label ? label.textContent.trim() : 'Field';
+    const hint = field.validity.patternMismatch && field.name.includes('_band_number')
+      ? 'Use three-digit numbers, such as 012 or 012, 045.'
+      : field.validationMessage;
+    this.setBirdSaveStatus(`Not saved — ${name}: ${hint}`, 'error');
+  },
+
   async updateBird(event) {
     event.preventDefault();
     if (!this.state.currentBird) return;
+    const button = event.target.querySelector('button[type="submit"]');
+    if (button.disabled) return;
+    const id = this.state.currentBird.id;
+    button.disabled = true;
+    button.textContent = 'Saving…';
+    this.setBirdSaveStatus('Saving…', 'pending');
     try {
-      await this.api(`/api/family/pigeons/birds/${this.state.currentBird.id}`, {
+      const bird = await this.api(`/api/family/pigeons/birds/${id}`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(this.formToObject(event.target)),
       });
-      this.showToast('Bird updated');
-      const id = this.state.currentBird.id;
-      await this.loadAll();
-      await this.openBird(id);
+      this.state.currentBird = { ...this.state.currentBird, ...bird };
+      this.setBirdSaveStatus('Changes saved.', 'success');
+      this.showToast('Changes saved');
     } catch (err) {
-      this.showToast(err.message);
+      this.setBirdSaveStatus(`Not saved — ${err.message}. Please try again.`, 'error');
+      this.showToast(`Not saved: ${err.message}`);
+      return;
+    } finally {
+      button.disabled = false;
+      button.textContent = 'Save Changes';
+    }
+    try {
+      await this.loadAll();
+    } catch (err) {
+      this.setBirdSaveStatus('Changes saved. Other page information could not refresh; reload to update it.', 'success');
     }
   },
 
@@ -581,6 +625,7 @@ const PigeonApp = {
         <div class="form-grid">${this.birdFieldsHtml(b)}</div>
         <div class="row form-actions">
           <button class="primary" type="submit">Save Changes</button>
+          <span class="bird-save-status" data-bird-save-status role="status" aria-live="polite" aria-atomic="true"></span>
           <button class="danger" type="button" data-action="delete-bird" data-bird-id="${Number(b.id)}">Delete Bird</button>
         </div>
       </form>
@@ -595,7 +640,10 @@ const PigeonApp = {
       <div class="section-head"><div><h3>Photos</h3><p>Upload photos from the phone camera or library.</p></div></div>
       ${this.photoForm()}
       <div class="photo-grid">${photos}</div>`;
-    document.querySelector('[data-form="edit-bird"]').addEventListener('submit', event => this.updateBird(event));
+    const birdForm = document.querySelector('[data-form="edit-bird"]');
+    birdForm.addEventListener('submit', event => this.updateBird(event));
+    birdForm.addEventListener('invalid', event => this.birdFormInvalid(event), true);
+    birdForm.addEventListener('input', () => this.setBirdSaveStatus('Unsaved changes.', ''));
     document.querySelector('[data-form="dated-note"]').addEventListener('submit', event => this.saveDatedNote(event));
     document.querySelector('[data-form="add-weight"]').addEventListener('submit', event => this.addWeight(event));
     const eggCycleForm = document.querySelector('[data-form="egg-cycle"]');
@@ -1277,6 +1325,20 @@ const PigeonApp = {
     this.loadBirds();
   },
 };
+
+document.addEventListener('invalid', event => {
+  const details = event.target.closest('.leg-bands details');
+  if (details) details.open = true;
+}, true);
+
+document.addEventListener('change', event => {
+  if (!event.target.matches('select[name="status"]')) return;
+  const form = event.target.closest('form');
+  const bands = form && form.querySelector('.leg-bands');
+  if (!bands) return;
+  bands.hidden = event.target.value !== 'permanent_resident';
+  bands.disabled = bands.hidden;
+});
 
 document.addEventListener('click', event => {
   const target = event.target.closest('[data-action], [data-view-jump]');

@@ -450,7 +450,9 @@ test('/projects pages are visible to authenticated users while agent work logs a
       assert.match(hub.body, /Agent Work Logs/);
       assert.match(hub.body, /Security System/);
       assert.match(hub.body, /DIY CO2 Mosquito Trap/);
-      assert.match(hub.body, /3 entries/);
+      assert.match(hub.body, /5 entries/);
+      assert.match(hub.body, /Home Layouts/);
+      assert.match(hub.body, /WoW Forever/);
 
       const security = await request(baseUrl, '/projects/security-system');
       assert.equal(security.res.status, 200);
@@ -490,7 +492,9 @@ test('/projects pages are visible to authenticated users while agent work logs a
       assert.match(hub.body, /Agent Work Logs/);
       assert.match(hub.body, /Security System/);
       assert.match(hub.body, /DIY CO2 Mosquito Trap/);
-      assert.match(hub.body, /3 entries/);
+      assert.match(hub.body, /5 entries/);
+      assert.match(hub.body, /Home Layouts/);
+      assert.match(hub.body, /WoW Forever/);
 
       const security = await request(baseUrl, '/projects/security-system');
       assert.equal(security.res.status, 200);
@@ -583,21 +587,35 @@ test('home page renders authenticated family links instead of static public inde
   });
 });
 
-test('/projects/wow-forever is family-only and served outside public/', async () => {
+test('/projects/wow-forever hub and leveling guide are family-only and served outside public/', async () => {
   const privatePagesDir = fs.mkdtempSync(path.join(os.tmpdir(), 'private-pages-'));
+  fs.writeFileSync(path.join(privatePagesDir, 'wow-forever.html'), '<!DOCTYPE html><title>WoW hub</title>');
   fs.writeFileSync(path.join(privatePagesDir, 'wow-forever-leveling.html'), '<!DOCTYPE html><title>WoW guide</title>');
   const dependencies = { ...makeDeps(), privatePagesDir };
 
   const generalApp = createApp({ accessAuth: makeAuth('general'), dependencies });
   await withServer(generalApp, async baseUrl => {
-    const result = await request(baseUrl, '/projects/wow-forever', { headers: { Accept: 'application/json' } });
-    assert.equal(result.res.status, 403);
+    for (const url of ['/projects/wow-forever', '/projects/wow-forever/leveling']) {
+      const result = await request(baseUrl, url, { headers: { Accept: 'application/json' } });
+      assert.equal(result.res.status, 403);
+    }
   });
 
   const familyApp = createApp({ accessAuth: makeAuth('family'), dependencies });
   await withServer(familyApp, async baseUrl => {
-    const result = await request(baseUrl, '/projects/wow-forever');
-    assert.equal(result.res.status, 200);
-    assert.match(result.body, /WoW guide/);
+    const hub = await request(baseUrl, '/projects/wow-forever');
+    assert.equal(hub.res.status, 200);
+    assert.match(hub.body, /WoW hub/);
+    const guide = await request(baseUrl, '/projects/wow-forever/leveling');
+    assert.equal(guide.res.status, 200);
+    assert.match(guide.body, /WoW guide/);
+  });
+
+  // A page that was never copied to the server gets the friendly 404, not a stack trace.
+  fs.rmSync(path.join(privatePagesDir, 'wow-forever-leveling.html'));
+  await withServer(createApp({ accessAuth: makeAuth('family'), dependencies }), async baseUrl => {
+    const missing = await request(baseUrl, '/projects/wow-forever/leveling');
+    assert.equal(missing.res.status, 404);
+    assert.match(missing.body, /not been copied/);
   });
 });

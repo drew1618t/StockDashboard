@@ -23,7 +23,7 @@ function renderProjectsPage() {
       <main class="idx">
         <div class="idx-head">
           <span>Index</span>
-          <span>3 entries</span>
+          <span>5 entries</span>
         </div>
 
         <a href="/projects/agent-work" class="entry" data-name="I. Agent Work Logs">
@@ -54,6 +54,23 @@ function renderProjectsPage() {
             <div class="tags"><span>Build</span><span>Yard</span><span>Aedes</span></div>
           </div>
           <div class="meta"><strong>&rarr;</strong>Plan</div>
+        </a>
+        <a href="/projects/home-layouts/" class="entry" data-name="IV. Home Layouts">
+          <div class="num">IV.</div>
+          <div class="body">
+            <h2>Home Layouts</h2>
+            <p>Two current floor plans for Drew and Kaili, with earlier concepts in the archive.</p>
+          </div>
+          <div class="meta"><strong>&rarr;</strong>Compare</div>
+        </a>
+        <a href="/projects/wow-forever" class="entry" data-name="V. WoW Forever">
+          <div class="num">V.</div>
+          <div class="body">
+            <h2>WoW Forever</h2>
+            <p>Two-account gold plan: vendor break-even prices, an AH price check, and the Undead Paladin leveling route.</p>
+            <div class="tags"><span>Gold</span><span>Leveling</span><span>Nov 4</span></div>
+          </div>
+          <div class="meta"><strong>&rarr;</strong>Open</div>
         </a>
       </main>
     </div>
