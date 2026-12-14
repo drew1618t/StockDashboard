@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-15T14:44:39.161516+00:00",
+  "generated_at": "2026-12-14T19:16:34.440939+00:00",
   "source_notes": {
     "holdings": "WPR YouTube membership allocation slides supplied by Andrew",
     "date_basis": "Snapshot dates are derived from Andrew's ordering on 2026-08-30: SIMO slide is two weeks old, FIGR slide is one week old, ALAB slide is current.",
@@ -7,228 +7,216 @@
     "weight_change_rule": "change_pct compares consecutive slides and includes price moves; it is not a trade record."
   },
   "current": {
-    "snapshot_date": "2026-11-08",
-    "date_basis": "Dated November 8, 2026 from Andrew supplying the screenshot on that date; the screenshot itself has no visible calendar date.",
-    "source_image": "screenshots/2026-11-08_alab.png",
-    "slide_title": "Portfolio Allocations & Returns",
+    "snapshot_date": "2026-12-13",
+    "date_basis": "Dated December 13, 2026 from Andrew supplying the screenshot on December 14, 2026 and describing it as 'his allocation from yesterday'; the screenshot itself has no visible calendar date.",
+    "source_image": "screenshots/2026-12-13_alab.png",
+    "slide_title": "Portfolio Allocations",
     "reported_metrics": {
-      "ytd_return_pct": -11.0,
-      "foreign_listed_tech_pct": 2.6,
-      "top_4_pct": 64.0,
-      "top_7_pct": 80.9,
+      "ytd_return_pct": -7.0,
+      "foreign_listed_tech_pct": 2.5,
+      "top_2_pct": 36.5,
+      "top_5_pct": 70.5,
+      "non_ai_pct": 47.5,
       "return_2024_pct": 146.0,
       "return_2025_pct": 112.0,
-      "cumulative_return_pct": 364.0
+      "cumulative_return_pct": 385.0
     },
-    "slide_notes": [],
+    "slide_notes": [
+      "SOLD: EROC, SMTC",
+      "BOUGHT & SOLD: ACCV"
+    ],
     "holdings": [
       {
         "ticker": "ALAB",
         "company_name": "Astera Labs",
-        "weight_pct": 19.8,
-        "previous_weight_pct": 15.4,
-        "change_pct": 4.4,
+        "weight_pct": 18.7,
+        "previous_weight_pct": 19.2,
+        "change_pct": -0.5,
         "slide_status": "on_both_slides",
         "disclosed_decision": {
-          "status": "added",
-          "video_id": "Go2UN72-22Y"
+          "status": "held_no_new_thesis",
+          "video_id": "0pRNNAGAsro"
         }
       },
       {
         "ticker": "FIGR",
         "company_name": "Figure Technology",
-        "weight_pct": 17.4,
-        "previous_weight_pct": 11.9,
-        "change_pct": 5.5,
+        "weight_pct": 17.8,
+        "previous_weight_pct": 17.5,
+        "change_pct": 0.3,
         "slide_status": "on_both_slides",
         "disclosed_decision": {
-          "status": "added",
-          "video_id": "Go2UN72-22Y"
-        }
-      },
-      {
-        "ticker": "SIMO",
-        "company_name": "Silicon Motion",
-        "weight_pct": 14.7,
-        "previous_weight_pct": 15.3,
-        "change_pct": -0.6,
-        "slide_status": "on_both_slides",
-        "disclosed_decision": {
-          "status": "trimmed_then_added",
-          "video_id": "Go2UN72-22Y"
+          "status": "held_no_new_thesis",
+          "video_id": "0pRNNAGAsro"
         }
       },
       {
         "ticker": "LIFE",
         "company_name": "Ethos Technologies",
-        "weight_pct": 12.1,
-        "previous_weight_pct": 17.9,
-        "change_pct": -5.8,
+        "weight_pct": 13.3,
+        "previous_weight_pct": 12.5,
+        "change_pct": 0.8,
         "slide_status": "on_both_slides",
         "disclosed_decision": {
-          "status": "trimmed",
-          "video_id": "Go2UN72-22Y"
+          "status": "held_high_confidence_no_new_thesis",
+          "video_id": "0pRNNAGAsro"
+        }
+      },
+      {
+        "ticker": "SIMO",
+        "company_name": "Silicon Motion",
+        "weight_pct": 11.6,
+        "previous_weight_pct": 11.7,
+        "change_pct": -0.1,
+        "slide_status": "on_both_slides",
+        "disclosed_decision": {
+          "status": "held_high_confidence_no_new_thesis",
+          "video_id": "0pRNNAGAsro"
         }
       },
       {
         "ticker": "DOCN",
         "company_name": "DigitalOcean",
-        "weight_pct": 7.6,
-        "previous_weight_pct": 5.7,
-        "change_pct": 1.9,
+        "weight_pct": 9.1,
+        "previous_weight_pct": 9.4,
+        "change_pct": -0.3,
         "slide_status": "on_both_slides",
         "disclosed_decision": {
-          "status": "added",
-          "video_id": "Go2UN72-22Y"
-        }
-      },
-      {
-        "ticker": "ONTO",
-        "company_name": "Onto Innovation",
-        "weight_pct": 5.3,
-        "previous_weight_pct": 5.3,
-        "change_pct": 0.0,
-        "slide_status": "on_both_slides",
-        "disclosed_decision": {
-          "status": "held_no_new_thesis",
-          "video_id": "Go2UN72-22Y"
+          "status": "held_high_confidence_no_new_thesis",
+          "video_id": "0pRNNAGAsro"
         }
       },
       {
         "ticker": "YOU",
         "company_name": "Clear Secure",
-        "weight_pct": 4.0,
-        "previous_weight_pct": 1.9,
-        "change_pct": 2.1,
+        "weight_pct": 5.6,
+        "previous_weight_pct": 4.7,
+        "change_pct": 0.9,
         "slide_status": "on_both_slides",
         "disclosed_decision": {
-          "status": "added_then_trimmed",
-          "video_id": "Go2UN72-22Y"
-        }
-      },
-      {
-        "ticker": "KLIC",
-        "company_name": "Kulicke & Soffa",
-        "weight_pct": 3.6,
-        "previous_weight_pct": 3.5,
-        "change_pct": 0.1,
-        "slide_status": "on_both_slides",
-        "disclosed_decision": {
-          "status": "held_no_new_thesis",
-          "video_id": "Go2UN72-22Y"
-        }
-      },
-      {
-        "ticker": "APP",
-        "company_name": "AppLovin",
-        "weight_pct": 2.9,
-        "previous_weight_pct": null,
-        "change_pct": null,
-        "slide_status": "new_on_slide",
-        "disclosed_decision": {
-          "status": "new_position",
-          "video_id": "Go2UN72-22Y"
-        }
-      },
-      {
-        "ticker": "VIAV",
-        "company_name": "Viavi Solutions",
-        "weight_pct": 2.8,
-        "previous_weight_pct": 4.8,
-        "change_pct": -2.0,
-        "slide_status": "on_both_slides",
-        "disclosed_decision": {
-          "status": "trimmed",
-          "video_id": "Go2UN72-22Y"
-        }
-      },
-      {
-        "ticker": "MKSI",
-        "company_name": "MKS Inc",
-        "weight_pct": 2.7,
-        "previous_weight_pct": 2.4,
-        "change_pct": 0.3,
-        "slide_status": "on_both_slides",
-        "disclosed_decision": {
-          "status": "added_then_trimmed",
-          "video_id": "Go2UN72-22Y"
+          "status": "added",
+          "video_id": "0pRNNAGAsro"
         }
       },
       {
         "ticker": "NET",
         "company_name": "Cloudflare",
-        "weight_pct": 2.2,
-        "previous_weight_pct": 0.2,
-        "change_pct": 2.0,
+        "weight_pct": 5.2,
+        "previous_weight_pct": 6.2,
+        "change_pct": -1.0,
+        "slide_status": "on_both_slides",
+        "disclosed_decision": {
+          "status": "held_medium_confidence_no_new_thesis",
+          "video_id": "0pRNNAGAsro"
+        }
+      },
+      {
+        "ticker": "APP",
+        "company_name": "AppLovin",
+        "weight_pct": 5.0,
+        "previous_weight_pct": 4.1,
+        "change_pct": 0.9,
+        "slide_status": "on_both_slides",
+        "disclosed_decision": {
+          "status": "held_medium_confidence_no_new_thesis",
+          "video_id": "0pRNNAGAsro"
+        }
+      },
+      {
+        "ticker": "U",
+        "company_name": "Unity Software",
+        "weight_pct": 3.8,
+        "previous_weight_pct": 3.2,
+        "change_pct": 0.6,
         "slide_status": "on_both_slides",
         "disclosed_decision": {
           "status": "added",
-          "video_id": "Go2UN72-22Y"
+          "video_id": "0pRNNAGAsro"
         }
       },
       {
         "ticker": "PENG",
         "company_name": "Penguin Solutions",
-        "weight_pct": 2.0,
-        "previous_weight_pct": 1.1,
-        "change_pct": 0.9,
+        "weight_pct": 2.7,
+        "previous_weight_pct": 2.7,
+        "change_pct": 0.0,
         "slide_status": "on_both_slides",
         "disclosed_decision": {
           "status": "added",
-          "video_id": "Go2UN72-22Y"
+          "video_id": "0pRNNAGAsro"
+        }
+      },
+      {
+        "ticker": "CHYM",
+        "company_name": "Chime Financial",
+        "weight_pct": 1.4,
+        "previous_weight_pct": 1.1,
+        "change_pct": 0.3,
+        "slide_status": "on_both_slides",
+        "disclosed_decision": {
+          "status": "added",
+          "video_id": "0pRNNAGAsro"
+        }
+      },
+      {
+        "ticker": "VIAV",
+        "company_name": "Viavi Solutions",
+        "weight_pct": 1.0,
+        "previous_weight_pct": 1.0,
+        "change_pct": 0.0,
+        "slide_status": "on_both_slides",
+        "disclosed_decision": {
+          "status": "held_low_allocation_no_new_thesis",
+          "video_id": "0pRNNAGAsro"
+        }
+      },
+      {
+        "ticker": "ONTO",
+        "company_name": "Onto Innovation",
+        "weight_pct": 0.8,
+        "previous_weight_pct": 0.9,
+        "change_pct": -0.1,
+        "slide_status": "on_both_slides",
+        "disclosed_decision": {
+          "status": "held_low_allocation_no_new_thesis",
+          "video_id": "0pRNNAGAsro"
+        }
+      },
+      {
+        "ticker": "CLH",
+        "company_name": "Clean Harbors",
+        "weight_pct": 0.6,
+        "previous_weight_pct": 0.6,
+        "change_pct": 0.0,
+        "slide_status": "on_both_slides",
+        "disclosed_decision": {
+          "status": "held_low_allocation_no_new_thesis",
+          "video_id": "0pRNNAGAsro"
+        }
+      },
+      {
+        "ticker": "KLIC",
+        "company_name": "Kulicke & Soffa",
+        "weight_pct": 0.5,
+        "previous_weight_pct": 1.1,
+        "change_pct": -0.6,
+        "slide_status": "on_both_slides",
+        "disclosed_decision": {
+          "status": "trimmed",
+          "video_id": "0pRNNAGAsro"
         }
       }
     ],
-    "previous_snapshot_date": "2026-11-01",
+    "previous_snapshot_date": "2026-12-06",
     "departed": [
-      {
-        "ticker": "MTSI",
-        "company_name": "MACOM Technology",
-        "previous_weight_pct": 5.7,
-        "slide_status": "not_on_slide",
-        "disclosed_decision": {
-          "status": "sold",
-          "video_id": "Go2UN72-22Y"
-        }
-      },
-      {
-        "ticker": "RDVT",
-        "company_name": "RedViolet",
-        "previous_weight_pct": 2.5,
-        "slide_status": "not_on_slide",
-        "disclosed_decision": {
-          "status": "sold",
-          "video_id": "Go2UN72-22Y"
-        }
-      },
       {
         "ticker": "SMTC",
         "company_name": "Semtech",
-        "previous_weight_pct": 1.8,
+        "previous_weight_pct": 1.1,
         "slide_status": "not_on_slide",
         "disclosed_decision": {
           "status": "sold",
-          "video_id": "Go2UN72-22Y"
-        }
-      },
-      {
-        "ticker": "COHU",
-        "company_name": "Cohu",
-        "previous_weight_pct": 1.6,
-        "slide_status": "not_on_slide",
-        "disclosed_decision": {
-          "status": "sold",
-          "video_id": "Go2UN72-22Y"
-        }
-      },
-      {
-        "ticker": "BE",
-        "company_name": "Bloom Energy",
-        "previous_weight_pct": 0.2,
-        "slide_status": "not_on_slide",
-        "disclosed_decision": {
-          "status": "sold",
-          "video_id": "Go2UN72-22Y"
+          "video_id": "0pRNNAGAsro"
         }
       }
     ]
@@ -1457,6 +1445,503 @@
           "ticker": "PENG",
           "company_name": "Penguin Solutions",
           "weight_pct": 2.0
+        }
+      ]
+    },
+    {
+      "snapshot_date": "2026-11-15",
+      "date_basis": "Dated November 15, 2026 from Andrew supplying the screenshot on December 14, 2026 and describing it as the week before the November 22 slide; the screenshot itself has no visible calendar date.",
+      "source_image": "screenshots/2026-11-15_alab.png",
+      "slide_title": "Portfolio Allocations",
+      "reported_metrics": {
+        "ytd_return_pct": -2.0,
+        "foreign_listed_tech_pct": 2.6,
+        "top_2_pct": 38.6,
+        "top_5_pct": 71.8,
+        "non_ai_pct": 42.0,
+        "return_2024_pct": 146.0,
+        "return_2025_pct": 112.0,
+        "cumulative_return_pct": 411.0
+      },
+      "slide_notes": [
+        "SOLD: MKS Inc",
+        "Bought & Sold: COHR, UCTT"
+      ],
+      "holdings": [
+        {
+          "ticker": "ALAB",
+          "company_name": "Astera Labs",
+          "weight_pct": 21.0
+        },
+        {
+          "ticker": "FIGR",
+          "company_name": "Figure Technology",
+          "weight_pct": 17.6
+        },
+        {
+          "ticker": "SIMO",
+          "company_name": "Silicon Motion",
+          "weight_pct": 12.4
+        },
+        {
+          "ticker": "LIFE",
+          "company_name": "Ethos Technologies",
+          "weight_pct": 11.0
+        },
+        {
+          "ticker": "DOCN",
+          "company_name": "DigitalOcean",
+          "weight_pct": 9.8
+        },
+        {
+          "ticker": "YOU",
+          "company_name": "Clear Secure",
+          "weight_pct": 4.7
+        },
+        {
+          "ticker": "NET",
+          "company_name": "Cloudflare",
+          "weight_pct": 4.7
+        },
+        {
+          "ticker": "APP",
+          "company_name": "AppLovin",
+          "weight_pct": 4.3
+        },
+        {
+          "ticker": "KLIC",
+          "company_name": "Kulicke & Soffa",
+          "weight_pct": 3.5
+        },
+        {
+          "ticker": "U",
+          "company_name": "Unity Software",
+          "weight_pct": 3.4
+        },
+        {
+          "ticker": "PENG",
+          "company_name": "Penguin Solutions",
+          "weight_pct": 2.1
+        },
+        {
+          "ticker": "LFTO",
+          "company_name": "LiftOff Mobile",
+          "weight_pct": 1.0
+        },
+        {
+          "ticker": "VIAV",
+          "company_name": "Viavi Solutions",
+          "weight_pct": 0.9
+        },
+        {
+          "ticker": "ONTO",
+          "company_name": "Onto Innovation",
+          "weight_pct": 0.9
+        }
+      ]
+    },
+    {
+      "snapshot_date": "2026-11-22",
+      "date_basis": "Dated November 22, 2026 from Andrew supplying the screenshot on December 14, 2026 and describing it as the week before the November 29 slide; the screenshot itself has no visible calendar date.",
+      "source_image": "screenshots/2026-11-22_alab.png",
+      "slide_title": "Portfolio Allocations",
+      "reported_metrics": {
+        "ytd_return_pct": -16.0,
+        "foreign_listed_tech_pct": 2.6,
+        "top_2_pct": 38.5,
+        "top_5_pct": 70.9,
+        "non_ai_pct": 45.4,
+        "return_2024_pct": 146.0,
+        "return_2025_pct": 112.0,
+        "cumulative_return_pct": 338.0
+      },
+      "slide_notes": [
+        "NEW: CHYM, CLH"
+      ],
+      "holdings": [
+        {
+          "ticker": "ALAB",
+          "company_name": "Astera Labs",
+          "weight_pct": 20.0
+        },
+        {
+          "ticker": "FIGR",
+          "company_name": "Figure Technology",
+          "weight_pct": 18.5
+        },
+        {
+          "ticker": "LIFE",
+          "company_name": "Ethos Technologies",
+          "weight_pct": 12.1
+        },
+        {
+          "ticker": "SIMO",
+          "company_name": "Silicon Motion",
+          "weight_pct": 11.2
+        },
+        {
+          "ticker": "DOCN",
+          "company_name": "DigitalOcean",
+          "weight_pct": 9.1
+        },
+        {
+          "ticker": "NET",
+          "company_name": "Cloudflare",
+          "weight_pct": 5.2
+        },
+        {
+          "ticker": "YOU",
+          "company_name": "Clear Secure",
+          "weight_pct": 5.1
+        },
+        {
+          "ticker": "APP",
+          "company_name": "AppLovin",
+          "weight_pct": 4.3
+        },
+        {
+          "ticker": "U",
+          "company_name": "Unity Software",
+          "weight_pct": 3.3
+        },
+        {
+          "ticker": "PENG",
+          "company_name": "Penguin Solutions",
+          "weight_pct": 2.5
+        },
+        {
+          "ticker": "KLIC",
+          "company_name": "Kulicke & Soffa",
+          "weight_pct": 2.2
+        },
+        {
+          "ticker": "CHYM",
+          "company_name": "Chime Financial",
+          "weight_pct": 1.0
+        },
+        {
+          "ticker": "VIAV",
+          "company_name": "Viavi Solutions",
+          "weight_pct": 1.0
+        },
+        {
+          "ticker": "ONTO",
+          "company_name": "Onto Innovation",
+          "weight_pct": 0.9
+        },
+        {
+          "ticker": "CLH",
+          "company_name": "Clean Harbors",
+          "weight_pct": 0.6
+        },
+        {
+          "ticker": "LFTO",
+          "company_name": "LiftOff Mobile",
+          "weight_pct": 0.5
+        }
+      ]
+    },
+    {
+      "snapshot_date": "2026-11-29",
+      "date_basis": "Dated November 29, 2026 from Andrew supplying the screenshot on December 14, 2026 and describing it as the week before the December 6 slide; the screenshot itself has no visible calendar date.",
+      "source_image": "screenshots/2026-11-29_alab.png",
+      "slide_title": "Portfolio Allocations",
+      "reported_metrics": {
+        "ytd_return_pct": -7.0,
+        "foreign_listed_tech_pct": 2.5,
+        "top_2_pct": 39.1,
+        "top_5_pct": 71.2,
+        "non_ai_pct": 44.7,
+        "return_2024_pct": 146.0,
+        "return_2025_pct": 112.0,
+        "cumulative_return_pct": 385.0
+      },
+      "slide_notes": [
+        "NEW: Semtech"
+      ],
+      "holdings": [
+        {
+          "ticker": "ALAB",
+          "company_name": "Astera Labs",
+          "weight_pct": 20.6
+        },
+        {
+          "ticker": "FIGR",
+          "company_name": "Figure Technology",
+          "weight_pct": 18.5
+        },
+        {
+          "ticker": "SIMO",
+          "company_name": "Silicon Motion",
+          "weight_pct": 11.6
+        },
+        {
+          "ticker": "LIFE",
+          "company_name": "Ethos Technologies",
+          "weight_pct": 11.5
+        },
+        {
+          "ticker": "DOCN",
+          "company_name": "DigitalOcean",
+          "weight_pct": 9.0
+        },
+        {
+          "ticker": "NET",
+          "company_name": "Cloudflare",
+          "weight_pct": 5.0
+        },
+        {
+          "ticker": "YOU",
+          "company_name": "Clear Secure",
+          "weight_pct": 4.8
+        },
+        {
+          "ticker": "APP",
+          "company_name": "AppLovin",
+          "weight_pct": 4.4
+        },
+        {
+          "ticker": "U",
+          "company_name": "Unity Software",
+          "weight_pct": 3.4
+        },
+        {
+          "ticker": "PENG",
+          "company_name": "Penguin Solutions",
+          "weight_pct": 2.5
+        },
+        {
+          "ticker": "KLIC",
+          "company_name": "Kulicke & Soffa",
+          "weight_pct": 1.1
+        },
+        {
+          "ticker": "SMTC",
+          "company_name": "Semtech",
+          "weight_pct": 1.1
+        },
+        {
+          "ticker": "CHYM",
+          "company_name": "Chime Financial",
+          "weight_pct": 1.0
+        },
+        {
+          "ticker": "VIAV",
+          "company_name": "Viavi Solutions",
+          "weight_pct": 0.9
+        },
+        {
+          "ticker": "ONTO",
+          "company_name": "Onto Innovation",
+          "weight_pct": 0.9
+        },
+        {
+          "ticker": "CLH",
+          "company_name": "Clean Harbors",
+          "weight_pct": 0.6
+        },
+        {
+          "ticker": "LFTO",
+          "company_name": "LiftOff Mobile",
+          "weight_pct": 0.5
+        }
+      ]
+    },
+    {
+      "snapshot_date": "2026-12-06",
+      "date_basis": "Dated December 6, 2026 from Andrew supplying the screenshot on December 14, 2026 and describing it as 'from 8 days ago'; the screenshot itself has no visible calendar date.",
+      "source_image": "screenshots/2026-12-06_alab.png",
+      "slide_title": "(title cropped from screenshot)",
+      "reported_metrics": {
+        "ytd_return_pct": -3.0,
+        "foreign_listed_tech_pct": 2.7,
+        "top_2_pct": 36.7,
+        "top_5_pct": 70.3,
+        "non_ai_pct": 43.7,
+        "return_2024_pct": 146.0,
+        "return_2025_pct": 112.0,
+        "cumulative_return_pct": 406.0
+      },
+      "slide_notes": [
+        "SOLD: LiftOff Mobile LFTO"
+      ],
+      "holdings": [
+        {
+          "ticker": "ALAB",
+          "company_name": "Astera Labs",
+          "weight_pct": 19.2
+        },
+        {
+          "ticker": "FIGR",
+          "company_name": "Figure Technology",
+          "weight_pct": 17.5
+        },
+        {
+          "ticker": "LIFE",
+          "company_name": "Ethos Technologies",
+          "weight_pct": 12.5
+        },
+        {
+          "ticker": "SIMO",
+          "company_name": "Silicon Motion",
+          "weight_pct": 11.7
+        },
+        {
+          "ticker": "DOCN",
+          "company_name": "DigitalOcean",
+          "weight_pct": 9.4
+        },
+        {
+          "ticker": "NET",
+          "company_name": "Cloudflare",
+          "weight_pct": 6.2
+        },
+        {
+          "ticker": "YOU",
+          "company_name": "Clear Secure",
+          "weight_pct": 4.7
+        },
+        {
+          "ticker": "APP",
+          "company_name": "AppLovin",
+          "weight_pct": 4.1
+        },
+        {
+          "ticker": "U",
+          "company_name": "Unity Software",
+          "weight_pct": 3.2
+        },
+        {
+          "ticker": "PENG",
+          "company_name": "Penguin Solutions",
+          "weight_pct": 2.7
+        },
+        {
+          "ticker": "SMTC",
+          "company_name": "Semtech",
+          "weight_pct": 1.1
+        },
+        {
+          "ticker": "CHYM",
+          "company_name": "Chime Financial",
+          "weight_pct": 1.1
+        },
+        {
+          "ticker": "KLIC",
+          "company_name": "Kulicke & Soffa",
+          "weight_pct": 1.1
+        },
+        {
+          "ticker": "VIAV",
+          "company_name": "Viavi Solutions",
+          "weight_pct": 1.0
+        },
+        {
+          "ticker": "ONTO",
+          "company_name": "Onto Innovation",
+          "weight_pct": 0.9
+        },
+        {
+          "ticker": "CLH",
+          "company_name": "Clean Harbors",
+          "weight_pct": 0.6
+        }
+      ]
+    },
+    {
+      "snapshot_date": "2026-12-13",
+      "date_basis": "Dated December 13, 2026 from Andrew supplying the screenshot on December 14, 2026 and describing it as 'his allocation from yesterday'; the screenshot itself has no visible calendar date.",
+      "source_image": "screenshots/2026-12-13_alab.png",
+      "slide_title": "Portfolio Allocations",
+      "reported_metrics": {
+        "ytd_return_pct": -7.0,
+        "foreign_listed_tech_pct": 2.5,
+        "top_2_pct": 36.5,
+        "top_5_pct": 70.5,
+        "non_ai_pct": 47.5,
+        "return_2024_pct": 146.0,
+        "return_2025_pct": 112.0,
+        "cumulative_return_pct": 385.0
+      },
+      "slide_notes": [
+        "SOLD: EROC, SMTC",
+        "BOUGHT & SOLD: ACCV"
+      ],
+      "holdings": [
+        {
+          "ticker": "ALAB",
+          "company_name": "Astera Labs",
+          "weight_pct": 18.7
+        },
+        {
+          "ticker": "FIGR",
+          "company_name": "Figure Technology",
+          "weight_pct": 17.8
+        },
+        {
+          "ticker": "LIFE",
+          "company_name": "Ethos Technologies",
+          "weight_pct": 13.3
+        },
+        {
+          "ticker": "SIMO",
+          "company_name": "Silicon Motion",
+          "weight_pct": 11.6
+        },
+        {
+          "ticker": "DOCN",
+          "company_name": "DigitalOcean",
+          "weight_pct": 9.1
+        },
+        {
+          "ticker": "YOU",
+          "company_name": "Clear Secure",
+          "weight_pct": 5.6
+        },
+        {
+          "ticker": "NET",
+          "company_name": "Cloudflare",
+          "weight_pct": 5.2
+        },
+        {
+          "ticker": "APP",
+          "company_name": "AppLovin",
+          "weight_pct": 5.0
+        },
+        {
+          "ticker": "U",
+          "company_name": "Unity Software",
+          "weight_pct": 3.8
+        },
+        {
+          "ticker": "PENG",
+          "company_name": "Penguin Solutions",
+          "weight_pct": 2.7
+        },
+        {
+          "ticker": "CHYM",
+          "company_name": "Chime Financial",
+          "weight_pct": 1.4
+        },
+        {
+          "ticker": "VIAV",
+          "company_name": "Viavi Solutions",
+          "weight_pct": 1.0
+        },
+        {
+          "ticker": "ONTO",
+          "company_name": "Onto Innovation",
+          "weight_pct": 0.8
+        },
+        {
+          "ticker": "CLH",
+          "company_name": "Clean Harbors",
+          "weight_pct": 0.6
+        },
+        {
+          "ticker": "KLIC",
+          "company_name": "Kulicke & Soffa",
+          "weight_pct": 0.5
         }
       ]
     }
@@ -3938,9 +4423,1878 @@
           }
         }
       ]
+    },
+    {
+      "snapshot_date": "2026-11-15",
+      "previous_snapshot_date": "2026-11-08",
+      "holdings": [
+        {
+          "ticker": "ALAB",
+          "company_name": "Astera Labs",
+          "weight_pct": 21.0,
+          "previous_weight_pct": 19.8,
+          "change_pct": 1.2,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_oversized_no_trade",
+            "video_id": "g1CB842sjSA"
+          }
+        },
+        {
+          "ticker": "FIGR",
+          "company_name": "Figure Technology",
+          "weight_pct": 17.6,
+          "previous_weight_pct": 17.4,
+          "change_pct": 0.2,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "g1CB842sjSA"
+          }
+        },
+        {
+          "ticker": "SIMO",
+          "company_name": "Silicon Motion",
+          "weight_pct": 12.4,
+          "previous_weight_pct": 14.7,
+          "change_pct": -2.3,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "trimmed",
+            "video_id": "g1CB842sjSA"
+          }
+        },
+        {
+          "ticker": "LIFE",
+          "company_name": "Ethos Technologies",
+          "weight_pct": 11.0,
+          "previous_weight_pct": 12.1,
+          "change_pct": -1.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "g1CB842sjSA"
+          }
+        },
+        {
+          "ticker": "DOCN",
+          "company_name": "DigitalOcean",
+          "weight_pct": 9.8,
+          "previous_weight_pct": 7.6,
+          "change_pct": 2.2,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "added",
+            "video_id": "g1CB842sjSA"
+          }
+        },
+        {
+          "ticker": "YOU",
+          "company_name": "Clear Secure",
+          "weight_pct": 4.7,
+          "previous_weight_pct": 4.0,
+          "change_pct": 0.7,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "added",
+            "video_id": "g1CB842sjSA"
+          }
+        },
+        {
+          "ticker": "NET",
+          "company_name": "Cloudflare",
+          "weight_pct": 4.7,
+          "previous_weight_pct": 2.2,
+          "change_pct": 2.5,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "added",
+            "video_id": "g1CB842sjSA"
+          }
+        },
+        {
+          "ticker": "APP",
+          "company_name": "AppLovin",
+          "weight_pct": 4.3,
+          "previous_weight_pct": 2.9,
+          "change_pct": 1.4,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "added_trimmed_added",
+            "video_id": "g1CB842sjSA"
+          }
+        },
+        {
+          "ticker": "KLIC",
+          "company_name": "Kulicke & Soffa",
+          "weight_pct": 3.5,
+          "previous_weight_pct": 3.6,
+          "change_pct": -0.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_awaiting_earnings",
+            "video_id": "g1CB842sjSA"
+          }
+        },
+        {
+          "ticker": "U",
+          "company_name": "Unity Software",
+          "weight_pct": 3.4,
+          "previous_weight_pct": null,
+          "change_pct": null,
+          "slide_status": "new_on_slide",
+          "disclosed_decision": {
+            "status": "new_position",
+            "video_id": "g1CB842sjSA"
+          }
+        },
+        {
+          "ticker": "PENG",
+          "company_name": "Penguin Solutions",
+          "weight_pct": 2.1,
+          "previous_weight_pct": 2.0,
+          "change_pct": 0.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "g1CB842sjSA"
+          }
+        },
+        {
+          "ticker": "LFTO",
+          "company_name": "LiftOff Mobile",
+          "weight_pct": 1.0,
+          "previous_weight_pct": null,
+          "change_pct": null,
+          "slide_status": "new_on_slide",
+          "disclosed_decision": {
+            "status": "new_starter_position",
+            "video_id": "g1CB842sjSA"
+          }
+        },
+        {
+          "ticker": "VIAV",
+          "company_name": "Viavi Solutions",
+          "weight_pct": 0.9,
+          "previous_weight_pct": 2.8,
+          "change_pct": -1.9,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "trimmed",
+            "video_id": "g1CB842sjSA"
+          }
+        },
+        {
+          "ticker": "ONTO",
+          "company_name": "Onto Innovation",
+          "weight_pct": 0.9,
+          "previous_weight_pct": 5.3,
+          "change_pct": -4.4,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "trimmed",
+            "video_id": "g1CB842sjSA"
+          }
+        }
+      ],
+      "departed": [
+        {
+          "ticker": "MKSI",
+          "company_name": "MKS Inc",
+          "previous_weight_pct": 2.7,
+          "slide_status": "not_on_slide",
+          "disclosed_decision": {
+            "status": "sold",
+            "video_id": "g1CB842sjSA"
+          }
+        }
+      ]
+    },
+    {
+      "snapshot_date": "2026-11-22",
+      "previous_snapshot_date": "2026-11-15",
+      "holdings": [
+        {
+          "ticker": "ALAB",
+          "company_name": "Astera Labs",
+          "weight_pct": 20.0,
+          "previous_weight_pct": 21.0,
+          "change_pct": -1.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_oversized_no_trade",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "FIGR",
+          "company_name": "Figure Technology",
+          "weight_pct": 18.5,
+          "previous_weight_pct": 17.6,
+          "change_pct": 0.9,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "trimmed",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "LIFE",
+          "company_name": "Ethos Technologies",
+          "weight_pct": 12.1,
+          "previous_weight_pct": 11.0,
+          "change_pct": 1.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "SIMO",
+          "company_name": "Silicon Motion",
+          "weight_pct": 11.2,
+          "previous_weight_pct": 12.4,
+          "change_pct": -1.2,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_watching_nvidia_impact",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "DOCN",
+          "company_name": "DigitalOcean",
+          "weight_pct": 9.1,
+          "previous_weight_pct": 9.8,
+          "change_pct": -0.7,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "added_unsized",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "NET",
+          "company_name": "Cloudflare",
+          "weight_pct": 5.2,
+          "previous_weight_pct": 4.7,
+          "change_pct": 0.5,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "added_unsized",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "YOU",
+          "company_name": "Clear Secure",
+          "weight_pct": 5.1,
+          "previous_weight_pct": 4.7,
+          "change_pct": 0.4,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "APP",
+          "company_name": "AppLovin",
+          "weight_pct": 4.3,
+          "previous_weight_pct": 4.3,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "U",
+          "company_name": "Unity Software",
+          "weight_pct": 3.3,
+          "previous_weight_pct": 3.4,
+          "change_pct": -0.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "PENG",
+          "company_name": "Penguin Solutions",
+          "weight_pct": 2.5,
+          "previous_weight_pct": 2.1,
+          "change_pct": 0.4,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "added_unsized",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "KLIC",
+          "company_name": "Kulicke & Soffa",
+          "weight_pct": 2.2,
+          "previous_weight_pct": 3.5,
+          "change_pct": -1.3,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "trimmed_one_third",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "CHYM",
+          "company_name": "Chime Financial",
+          "weight_pct": 1.0,
+          "previous_weight_pct": null,
+          "change_pct": null,
+          "slide_status": "new_on_slide",
+          "disclosed_decision": {
+            "status": "new_starter_position",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "VIAV",
+          "company_name": "Viavi Solutions",
+          "weight_pct": 1.0,
+          "previous_weight_pct": 0.9,
+          "change_pct": 0.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "ONTO",
+          "company_name": "Onto Innovation",
+          "weight_pct": 0.9,
+          "previous_weight_pct": 0.9,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "CLH",
+          "company_name": "Clean Harbors",
+          "weight_pct": 0.6,
+          "previous_weight_pct": null,
+          "change_pct": null,
+          "slide_status": "new_on_slide",
+          "disclosed_decision": {
+            "status": "new_starter_position",
+            "video_id": "n1W-TF1y6nc"
+          }
+        },
+        {
+          "ticker": "LFTO",
+          "company_name": "LiftOff Mobile",
+          "weight_pct": 0.5,
+          "previous_weight_pct": 1.0,
+          "change_pct": -0.5,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "trimmed",
+            "video_id": "n1W-TF1y6nc"
+          }
+        }
+      ],
+      "departed": []
+    },
+    {
+      "snapshot_date": "2026-11-29",
+      "previous_snapshot_date": "2026-11-22",
+      "holdings": [
+        {
+          "ticker": "ALAB",
+          "company_name": "Astera Labs",
+          "weight_pct": 20.6,
+          "previous_weight_pct": 20.0,
+          "change_pct": 0.6,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_oversized_no_new_thesis",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "FIGR",
+          "company_name": "Figure Technology",
+          "weight_pct": 18.5,
+          "previous_weight_pct": 18.5,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_oversized_no_new_thesis",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "SIMO",
+          "company_name": "Silicon Motion",
+          "weight_pct": 11.6,
+          "previous_weight_pct": 11.2,
+          "change_pct": 0.4,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "LIFE",
+          "company_name": "Ethos Technologies",
+          "weight_pct": 11.5,
+          "previous_weight_pct": 12.1,
+          "change_pct": -0.6,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "DOCN",
+          "company_name": "DigitalOcean",
+          "weight_pct": 9.0,
+          "previous_weight_pct": 9.1,
+          "change_pct": -0.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "NET",
+          "company_name": "Cloudflare",
+          "weight_pct": 5.0,
+          "previous_weight_pct": 5.2,
+          "change_pct": -0.2,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "YOU",
+          "company_name": "Clear Secure",
+          "weight_pct": 4.8,
+          "previous_weight_pct": 5.1,
+          "change_pct": -0.3,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "APP",
+          "company_name": "AppLovin",
+          "weight_pct": 4.4,
+          "previous_weight_pct": 4.3,
+          "change_pct": 0.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "U",
+          "company_name": "Unity Software",
+          "weight_pct": 3.4,
+          "previous_weight_pct": 3.3,
+          "change_pct": 0.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "PENG",
+          "company_name": "Penguin Solutions",
+          "weight_pct": 2.5,
+          "previous_weight_pct": 2.5,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "KLIC",
+          "company_name": "Kulicke & Soffa",
+          "weight_pct": 1.1,
+          "previous_weight_pct": 2.2,
+          "change_pct": -1.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "trimmed_keep_small",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "SMTC",
+          "company_name": "Semtech",
+          "weight_pct": 1.1,
+          "previous_weight_pct": null,
+          "change_pct": null,
+          "slide_status": "new_on_slide",
+          "disclosed_decision": {
+            "status": "restarted_starter_position",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "CHYM",
+          "company_name": "Chime Financial",
+          "weight_pct": 1.0,
+          "previous_weight_pct": 1.0,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_confidence_lowered_no_trade",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "VIAV",
+          "company_name": "Viavi Solutions",
+          "weight_pct": 0.9,
+          "previous_weight_pct": 1.0,
+          "change_pct": -0.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "ONTO",
+          "company_name": "Onto Innovation",
+          "weight_pct": 0.9,
+          "previous_weight_pct": 0.9,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "CLH",
+          "company_name": "Clean Harbors",
+          "weight_pct": 0.6,
+          "previous_weight_pct": 0.6,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "cEQIN-IqyWg"
+          }
+        },
+        {
+          "ticker": "LFTO",
+          "company_name": "LiftOff Mobile",
+          "weight_pct": 0.5,
+          "previous_weight_pct": 0.5,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "cEQIN-IqyWg"
+          }
+        }
+      ],
+      "departed": []
+    },
+    {
+      "snapshot_date": "2026-12-06",
+      "previous_snapshot_date": "2026-11-29",
+      "holdings": [
+        {
+          "ticker": "ALAB",
+          "company_name": "Astera Labs",
+          "weight_pct": 19.2,
+          "previous_weight_pct": 20.6,
+          "change_pct": -1.4,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_trade",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "FIGR",
+          "company_name": "Figure Technology",
+          "weight_pct": 17.5,
+          "previous_weight_pct": 18.5,
+          "change_pct": -1.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "LIFE",
+          "company_name": "Ethos Technologies",
+          "weight_pct": 12.5,
+          "previous_weight_pct": 11.5,
+          "change_pct": 1.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "SIMO",
+          "company_name": "Silicon Motion",
+          "weight_pct": 11.7,
+          "previous_weight_pct": 11.6,
+          "change_pct": 0.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "DOCN",
+          "company_name": "DigitalOcean",
+          "weight_pct": 9.4,
+          "previous_weight_pct": 9.0,
+          "change_pct": 0.4,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "NET",
+          "company_name": "Cloudflare",
+          "weight_pct": 6.2,
+          "previous_weight_pct": 5.0,
+          "change_pct": 1.2,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "YOU",
+          "company_name": "Clear Secure",
+          "weight_pct": 4.7,
+          "previous_weight_pct": 4.8,
+          "change_pct": -0.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "APP",
+          "company_name": "AppLovin",
+          "weight_pct": 4.1,
+          "previous_weight_pct": 4.4,
+          "change_pct": -0.3,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_company_update",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "U",
+          "company_name": "Unity Software",
+          "weight_pct": 3.2,
+          "previous_weight_pct": 3.4,
+          "change_pct": -0.2,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_company_update",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "PENG",
+          "company_name": "Penguin Solutions",
+          "weight_pct": 2.7,
+          "previous_weight_pct": 2.5,
+          "change_pct": 0.2,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_company_update",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "SMTC",
+          "company_name": "Semtech",
+          "weight_pct": 1.1,
+          "previous_weight_pct": 1.1,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_confidence_lowered",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "CHYM",
+          "company_name": "Chime Financial",
+          "weight_pct": 1.1,
+          "previous_weight_pct": 1.0,
+          "change_pct": 0.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_likely_to_continue",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "KLIC",
+          "company_name": "Kulicke & Soffa",
+          "weight_pct": 1.1,
+          "previous_weight_pct": 1.1,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_new_concern",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "VIAV",
+          "company_name": "Viavi Solutions",
+          "weight_pct": 1.0,
+          "previous_weight_pct": 0.9,
+          "change_pct": 0.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_company_update",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "ONTO",
+          "company_name": "Onto Innovation",
+          "weight_pct": 0.9,
+          "previous_weight_pct": 0.9,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_confidence_above_allocation",
+            "video_id": "TUOL95cFOq8"
+          }
+        },
+        {
+          "ticker": "CLH",
+          "company_name": "Clean Harbors",
+          "weight_pct": 0.6,
+          "previous_weight_pct": 0.6,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_under_debate",
+            "video_id": "TUOL95cFOq8"
+          }
+        }
+      ],
+      "departed": [
+        {
+          "ticker": "LFTO",
+          "company_name": "LiftOff Mobile",
+          "previous_weight_pct": 0.5,
+          "slide_status": "not_on_slide",
+          "disclosed_decision": {
+            "status": "sold",
+            "video_id": "TUOL95cFOq8"
+          }
+        }
+      ]
+    },
+    {
+      "snapshot_date": "2026-12-13",
+      "previous_snapshot_date": "2026-12-06",
+      "holdings": [
+        {
+          "ticker": "ALAB",
+          "company_name": "Astera Labs",
+          "weight_pct": 18.7,
+          "previous_weight_pct": 19.2,
+          "change_pct": -0.5,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "0pRNNAGAsro"
+          }
+        },
+        {
+          "ticker": "FIGR",
+          "company_name": "Figure Technology",
+          "weight_pct": 17.8,
+          "previous_weight_pct": 17.5,
+          "change_pct": 0.3,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_no_new_thesis",
+            "video_id": "0pRNNAGAsro"
+          }
+        },
+        {
+          "ticker": "LIFE",
+          "company_name": "Ethos Technologies",
+          "weight_pct": 13.3,
+          "previous_weight_pct": 12.5,
+          "change_pct": 0.8,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_high_confidence_no_new_thesis",
+            "video_id": "0pRNNAGAsro"
+          }
+        },
+        {
+          "ticker": "SIMO",
+          "company_name": "Silicon Motion",
+          "weight_pct": 11.6,
+          "previous_weight_pct": 11.7,
+          "change_pct": -0.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_high_confidence_no_new_thesis",
+            "video_id": "0pRNNAGAsro"
+          }
+        },
+        {
+          "ticker": "DOCN",
+          "company_name": "DigitalOcean",
+          "weight_pct": 9.1,
+          "previous_weight_pct": 9.4,
+          "change_pct": -0.3,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_high_confidence_no_new_thesis",
+            "video_id": "0pRNNAGAsro"
+          }
+        },
+        {
+          "ticker": "YOU",
+          "company_name": "Clear Secure",
+          "weight_pct": 5.6,
+          "previous_weight_pct": 4.7,
+          "change_pct": 0.9,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "added",
+            "video_id": "0pRNNAGAsro"
+          }
+        },
+        {
+          "ticker": "NET",
+          "company_name": "Cloudflare",
+          "weight_pct": 5.2,
+          "previous_weight_pct": 6.2,
+          "change_pct": -1.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_medium_confidence_no_new_thesis",
+            "video_id": "0pRNNAGAsro"
+          }
+        },
+        {
+          "ticker": "APP",
+          "company_name": "AppLovin",
+          "weight_pct": 5.0,
+          "previous_weight_pct": 4.1,
+          "change_pct": 0.9,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_medium_confidence_no_new_thesis",
+            "video_id": "0pRNNAGAsro"
+          }
+        },
+        {
+          "ticker": "U",
+          "company_name": "Unity Software",
+          "weight_pct": 3.8,
+          "previous_weight_pct": 3.2,
+          "change_pct": 0.6,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "added",
+            "video_id": "0pRNNAGAsro"
+          }
+        },
+        {
+          "ticker": "PENG",
+          "company_name": "Penguin Solutions",
+          "weight_pct": 2.7,
+          "previous_weight_pct": 2.7,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "added",
+            "video_id": "0pRNNAGAsro"
+          }
+        },
+        {
+          "ticker": "CHYM",
+          "company_name": "Chime Financial",
+          "weight_pct": 1.4,
+          "previous_weight_pct": 1.1,
+          "change_pct": 0.3,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "added",
+            "video_id": "0pRNNAGAsro"
+          }
+        },
+        {
+          "ticker": "VIAV",
+          "company_name": "Viavi Solutions",
+          "weight_pct": 1.0,
+          "previous_weight_pct": 1.0,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_low_allocation_no_new_thesis",
+            "video_id": "0pRNNAGAsro"
+          }
+        },
+        {
+          "ticker": "ONTO",
+          "company_name": "Onto Innovation",
+          "weight_pct": 0.8,
+          "previous_weight_pct": 0.9,
+          "change_pct": -0.1,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_low_allocation_no_new_thesis",
+            "video_id": "0pRNNAGAsro"
+          }
+        },
+        {
+          "ticker": "CLH",
+          "company_name": "Clean Harbors",
+          "weight_pct": 0.6,
+          "previous_weight_pct": 0.6,
+          "change_pct": 0.0,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "held_low_allocation_no_new_thesis",
+            "video_id": "0pRNNAGAsro"
+          }
+        },
+        {
+          "ticker": "KLIC",
+          "company_name": "Kulicke & Soffa",
+          "weight_pct": 0.5,
+          "previous_weight_pct": 1.1,
+          "change_pct": -0.6,
+          "slide_status": "on_both_slides",
+          "disclosed_decision": {
+            "status": "trimmed",
+            "video_id": "0pRNNAGAsro"
+          }
+        }
+      ],
+      "departed": [
+        {
+          "ticker": "SMTC",
+          "company_name": "Semtech",
+          "previous_weight_pct": 1.1,
+          "slide_status": "not_on_slide",
+          "disclosed_decision": {
+            "status": "sold",
+            "video_id": "0pRNNAGAsro"
+          }
+        }
+      ]
     }
   ],
   "videos": [
+    {
+      "video_id": "0pRNNAGAsro",
+      "date": "2026-12-13",
+      "title": "Promising New Growth Stocks - EPISODE 12",
+      "url": "https://www.youtube.com/watch?v=0pRNNAGAsro",
+      "has_report": true,
+      "source_dir": "2026-12-13_0pRNNAGAsro",
+      "report_path": "transcripts/2026-12-13_0pRNNAGAsro/report.md",
+      "transcript_path": "transcripts/2026-12-13_0pRNNAGAsro/transcript.md",
+      "evidence_path": "transcripts/2026-12-13_0pRNNAGAsro/evidence.md",
+      "disclosed_decisions": [
+        {
+          "ticker": "ALAB",
+          "company": "Astera Labs",
+          "status": "held_no_new_thesis",
+          "weight_pct": 18.7,
+          "thesis": "Allocation only; named as one of two large positions. Cited as a valuation yardstick when calling Lattice expensive.",
+          "concern": null
+        },
+        {
+          "ticker": "FIGR",
+          "company": "Figure Technology",
+          "status": "held_no_new_thesis",
+          "weight_pct": 17.8,
+          "thesis": "Allocation only.",
+          "concern": null
+        },
+        {
+          "ticker": "LIFE",
+          "company": "Ethos Technologies",
+          "status": "held_high_confidence_no_new_thesis",
+          "weight_pct": 13.3,
+          "thesis": "Allocation only; grouped with 'high confidence names'.",
+          "concern": null
+        },
+        {
+          "ticker": "SIMO",
+          "company": "Silicon Motion",
+          "status": "held_high_confidence_no_new_thesis",
+          "weight_pct": 11.6,
+          "thesis": "Allocation only; grouped with 'high confidence names'.",
+          "concern": null
+        },
+        {
+          "ticker": "DOCN",
+          "company": "DigitalOcean",
+          "status": "held_high_confidence_no_new_thesis",
+          "weight_pct": 9.1,
+          "thesis": "Allocation only; grouped with 'high confidence names'.",
+          "concern": null
+        },
+        {
+          "ticker": "YOU",
+          "company": "Clear Secure",
+          "status": "added",
+          "weight_pct": 5.6,
+          "thesis": "Added 0.6% at $55.33 and 0.4% at $55.68. FedRAMP certification sponsored by CMS suggests progress in adjacent markets; gained confidence recently.",
+          "concern": null
+        },
+        {
+          "ticker": "NET",
+          "company": "Cloudflare",
+          "status": "held_medium_confidence_no_new_thesis",
+          "weight_pct": 5.2,
+          "thesis": "Allocation only; 'medium confidence'.",
+          "concern": null
+        },
+        {
+          "ticker": "APP",
+          "company": "AppLovin",
+          "status": "held_medium_confidence_no_new_thesis",
+          "weight_pct": 5.0,
+          "thesis": "Allocation only; 'medium confidence'.",
+          "concern": null
+        },
+        {
+          "ticker": "U",
+          "company": "Unity Software",
+          "status": "added",
+          "weight_pct": 3.8,
+          "thesis": "Added 0.3 (captioned without a % sign) at $55.19; gained confidence recently.",
+          "concern": null
+        },
+        {
+          "ticker": "PENG",
+          "company": "Penguin Solutions",
+          "status": "added",
+          "weight_pct": 2.7,
+          "thesis": "Added 0.5% at $39.91: gaining confidence on new product press releases and a collaboration with the much larger Marvell.",
+          "concern": null
+        },
+        {
+          "ticker": "CHYM",
+          "company": "Chime Financial",
+          "status": "added",
+          "weight_pct": 1.4,
+          "thesis": "Added 0.3% at $35.97; gained confidence recently.",
+          "concern": null
+        },
+        {
+          "ticker": "VIAV",
+          "company": "VIAVI Solutions",
+          "status": "held_low_allocation_no_new_thesis",
+          "weight_pct": 1.0,
+          "thesis": "Allocation only.",
+          "concern": null
+        },
+        {
+          "ticker": "ONTO",
+          "company": "Onto Innovation",
+          "status": "held_low_allocation_no_new_thesis",
+          "weight_pct": 0.8,
+          "thesis": "Allocation only.",
+          "concern": null
+        },
+        {
+          "ticker": "CLH",
+          "company": "Clean Harbors",
+          "status": "held_low_allocation_no_new_thesis",
+          "weight_pct": 0.6,
+          "thesis": "Allocation only.",
+          "concern": null
+        },
+        {
+          "ticker": "KLIC",
+          "company": "Kulicke & Soffa",
+          "status": "trimmed",
+          "weight_pct": 0.5,
+          "thesis": "Trimmed 0.5% (sale price not captioned). Kept the rest because it is 'so cheap now, I could not bring myself to fully sell the position.'",
+          "concern": "China sales routed through its Singapore manufacturing hub drawing scrutiny; whether hybrid bonding could get an advanced technology designation; says he does not fully understand the risk."
+        },
+        {
+          "ticker": "SMTC",
+          "company": "Semtech",
+          "status": "sold",
+          "weight_pct": null,
+          "thesis": "Sold 1.1% at $102.02 after its investor conference lowered his confidence.",
+          "concern": "China uncertainty and a large share of sales to Chinese companies that sell back to the US; planned divestiture may make revenue look low; copper edge and fiber edge are product lineups, not full platforms."
+        },
+        {
+          "ticker": "EROC",
+          "company": "EROC (captioned E-Rock/EROCK Inc., 'Evolv Inc.' and 'EHang'; ticker from slide)",
+          "status": "sold_starter_after_deep_dive",
+          "weight_pct": null,
+          "thesis": "Sold the 0.5% starter at $7.28. Scaling incredibly fast (Q3 revenue $153m, about 4x q/q), Rock Block a compelling alternative to delayed gas turbines, net cash over $500m, run-rate P/S 3.3, production sold out into early 2028.",
+          "concern": "Energy Impact Fund owns 40% with 47% voting power and need not hold after lockup (the blocker); over 80% of revenue in Texas; material weakness in controls; unauthorized Puerto Rico contract signature; backlog dipped in Q3; guidance only reaffirmed; sold-out capacity may limit beats."
+        },
+        {
+          "ticker": "ACCV",
+          "company": "ACCV (captioned Excelvation/Excellevation Holdings and 'Accel Entertainment Holdings'; ticker spoken and on slide)",
+          "status": "bought_and_sold_same_week",
+          "weight_pct": null,
+          "thesis": "Bought 0.5% at $11.33 on December 9 and sold at $10.88 on December 10. Liked broad hyperscaler customer base, bookings $770m and backlog $1.7bn, strong Q4 guide to $275m revenue, 4x order size, run-rate P/S 3.1.",
+          "concern": "Olympus Partners owns 85.4% (the reason for selling); material weakness in controls; net debt $557m; SG&A growing faster than revenue; gross margin around 30%."
+        },
+        {
+          "ticker": "MPWR",
+          "company": "Monolithic Power Systems",
+          "status": "reviewed_valuation_doubts_not_owned",
+          "weight_pct": null,
+          "thesis": "Strong beat and guide (Q3 $1.2bn, +63%; Q4 top end +84%), net cash and stable 55% gross margin.",
+          "concern": "$65.3bn market cap at 13.6 run-rate P/S 'seems overvalued'; competitive field so not necessarily unique; tripling would require close to $200bn; very short prepared remarks a yellow flag. No explicit pass or watchlist label."
+        },
+        {
+          "ticker": "LSCC",
+          "company": "Lattice Semiconductor",
+          "status": "passed_not_owned",
+          "weight_pct": null,
+          "thesis": "Revenue +118% (organic +89%), guide +130%, at least 60% growth expected in 2027.",
+          "concern": "17.1 run-rate P/S above Astera Labs with $11m net income; debt-funded AMI acquisition; near all-time highs while semiconductors are beaten down: 'a clear pass'."
+        }
+      ]
+    },
+    {
+      "video_id": "TUOL95cFOq8",
+      "date": "2026-12-06",
+      "title": "Extended Growth Stock Portfolio Review - December 2026",
+      "url": "https://www.youtube.com/watch?v=TUOL95cFOq8",
+      "has_report": true,
+      "source_dir": "2026-12-06_TUOL95cFOq8",
+      "report_path": "transcripts/2026-12-06_TUOL95cFOq8/report.md",
+      "transcript_path": "transcripts/2026-12-06_TUOL95cFOq8/transcript.md",
+      "evidence_path": "transcripts/2026-12-06_TUOL95cFOq8/evidence.md",
+      "disclosed_decisions": [
+        {
+          "ticker": "ALAB",
+          "company": "Astera Labs",
+          "status": "held_no_trade",
+          "weight_pct": 19.2,
+          "thesis": "Top holding. Market sold it on Marvell's claim that the Astera-sponsored UALink standard will not succeed; he waits for competitive threats to show up in the numbers, as with two earlier cycles where financials kept accelerating.",
+          "concern": "Rumor-driven volatility; no business concern stated."
+        },
+        {
+          "ticker": "FIGR",
+          "company": "Figure Technology",
+          "status": "held_no_new_thesis",
+          "weight_pct": 17.5,
+          "thesis": "Allocation and non-AI classification only.",
+          "concern": "None stated."
+        },
+        {
+          "ticker": "LIFE",
+          "company": "Ethos Technologies",
+          "status": "held_no_new_thesis",
+          "weight_pct": 12.5,
+          "thesis": "Allocation only; now third, ahead of Silicon Motion.",
+          "concern": "None stated."
+        },
+        {
+          "ticker": "SIMO",
+          "company": "Silicon Motion",
+          "status": "held_no_new_thesis",
+          "weight_pct": 11.7,
+          "thesis": "Mentioned through Phison: boot drive demand exceeds what both can supply; encouraged by Silicon Motion's boot drive commentary; thinks the market underestimates memory controller companies.",
+          "concern": "Second-highest China sales share among his semiconductors, per his ordering."
+        },
+        {
+          "ticker": "DOCN",
+          "company": "DigitalOcean",
+          "status": "held_no_new_thesis",
+          "weight_pct": 9.4,
+          "thesis": "Allocation only.",
+          "concern": "None stated."
+        },
+        {
+          "ticker": "NET",
+          "company": "Cloudflare",
+          "status": "held_no_new_thesis",
+          "weight_pct": 6.2,
+          "thesis": "Allocation only; weight rose from 5.0% on November 29 with no disclosed trade.",
+          "concern": "None stated."
+        },
+        {
+          "ticker": "YOU",
+          "company": "Clear Secure",
+          "status": "held_no_new_thesis",
+          "weight_pct": 4.7,
+          "thesis": "Allocation and non-AI classification only.",
+          "concern": "None stated."
+        },
+        {
+          "ticker": "APP",
+          "company": "AppLovin",
+          "status": "held_company_update",
+          "weight_pct": 4.1,
+          "thesis": "Revenue growth reaccelerated to 55.5%. Third-party Axon Pixel install data, especially Shopify installs, could point to a strong Q4 if e-commerce is picking up.",
+          "concern": "He puts little weight on third-party tracking data, which can be error-prone."
+        },
+        {
+          "ticker": "U",
+          "company": "Unity Software",
+          "status": "held_company_update",
+          "weight_pct": 3.2,
+          "thesis": "Ad tech growing again; dominant engine share; first GAAP-profitable quarter went well beyond break-even ($121m, 19.5% margin).",
+          "concern": "AppLovin's lawsuit alleges data collection beyond what is allowed; no view stated on its merit."
+        },
+        {
+          "ticker": "PENG",
+          "company": "Penguin Solutions",
+          "status": "held_company_update",
+          "weight_pct": 2.7,
+          "thesis": "New management made a huge difference; rapid-fire releases and Marvell photonic memory collaboration; Cree LED sale should lift margins.",
+          "concern": "Lower margins than peers, offset by low-cost manufacturing."
+        },
+        {
+          "ticker": "SMTC",
+          "company": "Semtech",
+          "status": "held_confidence_lowered",
+          "weight_pct": 1.1,
+          "thesis": "Honest management, planned capacity ahead, accelerating bookings, fast TIA share gains, 1.6T ramping.",
+          "concern": "Confidence 'a bit lowered': could not identify the second acquisition the CEO cited, and the China transceiver issue is complex."
+        },
+        {
+          "ticker": "CHYM",
+          "company": "Chime Financial",
+          "status": "held_likely_to_continue",
+          "weight_pct": 1.1,
+          "thesis": "Conference confirmed its users are more valuable than competitors'; accelerating revenue growth, lower acquisition costs, LTV to CAC 10:1.",
+          "concern": "Still on the fence after the episode 11 fintech comparison; adjusted EBITDA margin below many competitors; unclear 62% incremental margin."
+        },
+        {
+          "ticker": "KLIC",
+          "company": "Kulicke & Soffa",
+          "status": "held_new_concern",
+          "weight_pct": 1.1,
+          "thesis": "Beat guidance with strong profitability; flat guide against typical seasonal decline; steady share count reduction.",
+          "concern": "67% of sales to China, the highest among his semiconductor holdings; selling to China through Singapore may draw scrutiny."
+        },
+        {
+          "ticker": "VIAV",
+          "company": "VIAVI Solutions",
+          "status": "held_company_update",
+          "weight_pct": 1.0,
+          "thesis": "Records across metrics; adjusted operating margin 16.3% to 29% in a year.",
+          "concern": "Recent releases seem somewhat random; no update on the optical testing business he sees as the core growth story."
+        },
+        {
+          "ticker": "ONTO",
+          "company": "Onto Innovation",
+          "status": "held_confidence_above_allocation",
+          "weight_pct": 0.9,
+          "thesis": "88% annual growth, expanding margins, displacing KLA; $400m buyback. Confidence higher than the current allocation; no addition disclosed.",
+          "concern": "Guide implies slight deceleration; Q&A left supply-chain and extended-factory questions."
+        },
+        {
+          "ticker": "CLH",
+          "company": "Clean Harbors",
+          "status": "held_under_debate",
+          "weight_pct": 0.6,
+          "thesis": "Diversifier with PFAS, reshoring and data center line-flushing opportunities he thinks the market has not appreciated.",
+          "concern": "Still debating the position: one of the safest and slowest growing stocks he has owned in a while; questions the strong-balance-sheet claim at $3.36bn debt; unsure about an analyst's high-single-digit growth remark."
+        },
+        {
+          "ticker": "EROC",
+          "company": "E-Rock Inc. (name as captioned; ticker spelled E R O C)",
+          "status": "started_starter_position",
+          "weight_pct": null,
+          "thesis": "Started December 2 at $7.52 with the Liftoff cash, mid-research, because the price kept rising. Gas generators as turbine alternatives; revenue up four times sequentially; strong balance sheet; $300m post-quarter bookings and record backlog; large counterparties.",
+          "concern": "Only reaffirmed full-year guidance despite a strong quarter, raising the question of a weaker next quarter. Research incomplete; deep dive planned for episode 12. Not on the slide or in the spoken allocation list."
+        },
+        {
+          "ticker": "LFTO",
+          "company": "Liftoff Mobile",
+          "status": "sold",
+          "weight_pct": null,
+          "thesis": "Sold November 30 at $25.21 to cash.",
+          "concern": "Secondary of about $170m with a $20m buyback and no other stated use of funds; buyback despite $1.4bn debt; low sequential guide and slow over-$100k customer growth."
+        },
+        {
+          "ticker": "8299.TW",
+          "company": "Phison Electronics",
+          "status": "added_foreign",
+          "weight_pct": null,
+          "thesis": "Added December 2 at NT$1,820 from foreign cash. Extraordinarily cheap (1.14 run-rate P/S, trailing PE 5.6) with exceptional growth; AI Adaptive on-prem promise; boot drive units up almost 20x. Clear choice as top foreign stock.",
+          "concern": "Gross margin down from an anomalous 65.4%; operating margin ticked down slightly."
+        },
+        {
+          "ticker": "2408.TW",
+          "company": "Nanya Technology",
+          "status": "held_foreign_no_new_thesis",
+          "weight_pct": null,
+          "thesis": "Sub-portfolio share only.",
+          "concern": "None stated."
+        },
+        {
+          "ticker": "SMOP.OL",
+          "company": "Smartoptics Group",
+          "status": "held_foreign_no_new_thesis",
+          "weight_pct": null,
+          "thesis": "Sub-portfolio share only.",
+          "concern": "None stated."
+        },
+        {
+          "ticker": "3006.TW",
+          "company": "Elite Semiconductor (ESMT)",
+          "status": "held_foreign_new_since_november_1",
+          "weight_pct": null,
+          "thesis": "Fabless specialty memory with revenue up 519% annually and 58% sequentially, 77.4% gross margin, net cash; extremely compelling valuation at 0.65 run-rate P/S.",
+          "concern": "Market likely discounts older memory technology."
+        },
+        {
+          "ticker": "2337.TW",
+          "company": "Macronix",
+          "status": "sold_foreign_watch",
+          "weight_pct": null,
+          "thesis": "Sale first disclosed November 15. Strong margins.",
+          "concern": "Bit shipments down in some categories, possibly fab constrained. Second thoughts about selling too early; will wait for the next report."
+        },
+        {
+          "ticker": "000660.KS",
+          "company": "SK hynix",
+          "status": "sold_foreign",
+          "weight_pct": null,
+          "thesis": "Still a great business; sale first disclosed November 15.",
+          "concern": "Already large; he prefers smaller companies; won conversion makes order errors easy."
+        },
+        {
+          "ticker": "5289.TW",
+          "company": "Innodisk",
+          "status": "sold_foreign",
+          "weight_pct": null,
+          "thesis": "Sale first disclosed November 15; mostly a numbers play.",
+          "concern": "No English transcripts; gross margin 65% to 49% as memory restocking hurt margins."
+        },
+        {
+          "ticker": "TRPO.MI",
+          "company": "Technoprobe",
+          "status": "sold_foreign",
+          "weight_pct": null,
+          "thesis": "Sale first disclosed November 15.",
+          "concern": "Lower sequential guide, FormFactor-like scaling issues, while FormFactor is over twice as cheap."
+        },
+        {
+          "ticker": "BE",
+          "company": "Bloom Energy",
+          "status": "market_example_not_held",
+          "weight_pct": null,
+          "thesis": "Rallied on an unofficial SpaceX fuel cell report from a Texas air permit; cited as innovation-driven volatility.",
+          "concern": "Not a current holding."
+        },
+        {
+          "ticker": "MRVL",
+          "company": "Marvell Technology",
+          "status": "competitor_statement_not_held",
+          "weight_pct": null,
+          "thesis": "Its claim that UALink will not succeed hit Astera Labs; contrasted with Semtech's respectful tone toward competitors; collaborating with Penguin.",
+          "concern": "Not a holding."
+        },
+        {
+          "ticker": "CRDO",
+          "company": "Credo Technology",
+          "status": "strategy_example_not_held",
+          "weight_pct": null,
+          "thesis": "Zero Flap Optics sounded like incredible tech, but numbers did not impress two quarters ago.",
+          "concern": "Used to illustrate reading financials literally."
+        },
+        {
+          "ticker": "HIMS",
+          "company": "Hims & Hers Health",
+          "status": "historical_example_2024",
+          "weight_pct": null,
+          "thesis": "2024 panic sale of about a third near the intraday low on an exaggerated Amazon threat.",
+          "concern": "Illustrates the snap-judgment mistake; not a current position."
+        }
+      ]
+    },
+    {
+      "video_id": "N1k-ykJBvSY",
+      "date": "2026-12-03",
+      "title": "Top 7 Growth Stocks - December 2026",
+      "url": "https://www.youtube.com/watch?v=N1k-ykJBvSY",
+      "has_report": true,
+      "source_dir": "2026-12-03_N1k-ykJBvSY",
+      "report_path": "transcripts/2026-12-03_N1k-ykJBvSY/report.md",
+      "transcript_path": "transcripts/2026-12-03_N1k-ykJBvSY/transcript.md",
+      "evidence_path": "transcripts/2026-12-03_N1k-ykJBvSY/evidence.md",
+      "disclosed_decisions": [
+        {
+          "ticker": "ALAB",
+          "company": "Astera Labs",
+          "status": "held_rank_disclosed_no_trade",
+          "weight_pct": null,
+          "thesis": "His highest-confidence stock. Custom silicon for AI systems with 49% sequential revenue growth; management cites a path to doubling content per XPU each generation, Scorpio run rate above $250m a quarter, a widening hyperscaler customer list for Scorpio P and X, higher PCIe 7 pricing and rising CXL interest for Leo.",
+          "concern": "Marvell said some Astera products may no longer be viable; WPR judges Marvell to be overselling and has no additional concern. Product, customer and run-rate claims are management statements relayed by WPR."
+        },
+        {
+          "ticker": "FIGR",
+          "company": "Figure Technology",
+          "status": "held_rank_disclosed_no_trade",
+          "weight_pct": null,
+          "thesis": "Blockchain lowers origination cost and adds securitization transparency; record partner additions three quarters running; Bank of America joining DART for warehouse lending; 57.7% adjusted EBITDA margin heading toward 60%. Thanksgiving-week loan volume of $446m still grew 111% annually.",
+          "concern": "No dollar commitment from Bank of America. Weekly volume and yields in circulation fell in the holiday week; he expects a rebound next week but will not trade on weekly data."
+        },
+        {
+          "ticker": "SIMO",
+          "company": "Silicon Motion",
+          "status": "held_rank_disclosed_no_trade",
+          "weight_pct": null,
+          "thesis": "Controller share gains as rivals exit; enterprise boot drives raising margins; joining Nvidia MGX. At UBS management described a boot-drive shortage through 2027, a customer list he reads as confirming Meta, MonTitan momentum, strong client share gains, a unique auto position, firm NAND pricing and contracts that lock in margins. He praises management's openness.",
+          "concern": "Management says it is R&D constrained and lacks a perfect controller for every hyperscaler project; working capital rising; he is unsure of the 1-2m unit time frame and the implications of a China CPU shortage."
+        },
+        {
+          "ticker": "LIFE",
+          "company": "Ethos Technologies",
+          "status": "held_rank_disclosed_no_trade",
+          "weight_pct": null,
+          "thesis": "Technology platform disrupting legacy life insurance; last quarter revenue $235m up 151%, Rule of 40 of 166, direct $119m up 112% and third-party $116m up 209%. He thinks Ethos 'seems to have figured out' direct life insurance sales.",
+          "concern": "Net income of $4.7m was lower than he expected because of aggressive marketing; he accepts the market-share trade-off. No significant November press releases."
+        },
+        {
+          "ticker": "DOCN",
+          "company": "DigitalOcean",
+          "status": "held_rank_disclosed_no_trade",
+          "weight_pct": null,
+          "thesis": "Moving up market with fast-rising agentic AI usage; Box collaboration and an AI website builder; at UBS management stressed owned infrastructure as an 'unfair advantage', a broad model catalog with routing, agentic data services, multi-product customers, capacity doubling to 150 MW next year and refusal of capacity-only demand. He reads higher ARR per MW as better return on investment.",
+          "concern": "Capex per MW has risen. Capacity figures were stated by analysts and confirmed only as management confidence."
+        },
+        {
+          "ticker": "NET",
+          "company": "Cloudflare",
+          "status": "held_rank_disclosed_no_trade",
+          "weight_pct": null,
+          "thesis": "Workers platform surge in agentic AI with security tailwinds; 39% revenue growth and a record 158,000 paying customers added; management sees a sales flywheel, new AI-native customers and agent monetization; GAAP profitability pulled in about two years, which pleased him after past criticism.",
+          "concern": "'A great company, but with an expensive stock price'; the high price is one factor keeping it at the lower end of his top seven."
+        },
+        {
+          "ticker": "YOU",
+          "company": "Clear Secure",
+          "status": "held_rank_disclosed_no_trade",
+          "weight_pct": null,
+          "thesis": "Airport identity expanding into healthcare, VA pilots, EMR integrations and cybersecurity, with strong profitability ($87m net income, 35.5% adjusted EBITDA margin, $500m cash flow guide). Held partly for diversification: it seems to trade counter to AI infrastructure and he calls it 'a fairly safe stock overall' with decent upside.",
+          "concern": "28% revenue growth 'is not the most impressive top line growth'."
+        }
+      ]
+    },
+    {
+      "video_id": "cEQIN-IqyWg",
+      "date": "2026-11-29",
+      "title": "Four Fintech Growth Stocks Examined In Depth & More - EPISODE 11",
+      "url": "https://www.youtube.com/watch?v=cEQIN-IqyWg",
+      "has_report": true,
+      "source_dir": "2026-11-29_cEQIN-IqyWg",
+      "report_path": "transcripts/2026-11-29_cEQIN-IqyWg/report.md",
+      "transcript_path": "transcripts/2026-11-29_cEQIN-IqyWg/transcript.md",
+      "evidence_path": "transcripts/2026-11-29_cEQIN-IqyWg/evidence.md",
+      "disclosed_decisions": [
+        {
+          "ticker": "ALAB",
+          "company": "Astera Labs",
+          "status": "held_oversized_no_new_thesis",
+          "weight_pct": 20.6,
+          "thesis": "Allocation only; named as one of two oversized positions and as a Semtech competitor.",
+          "concern": null
+        },
+        {
+          "ticker": "FIGR",
+          "company": "Figure Technology",
+          "status": "held_oversized_no_new_thesis",
+          "weight_pct": 18.5,
+          "thesis": "Allocation only; Figure's executive chairman Mike Cagney is a SoFi founder.",
+          "concern": null
+        },
+        {
+          "ticker": "SIMO",
+          "company": "Silicon Motion",
+          "status": "held_no_new_thesis",
+          "weight_pct": 11.6,
+          "thesis": "Allocation only; high-confidence group.",
+          "concern": null
+        },
+        {
+          "ticker": "LIFE",
+          "company": "Ethos Technologies",
+          "status": "held_no_new_thesis",
+          "weight_pct": 11.5,
+          "thesis": "Allocation only; high-confidence group.",
+          "concern": null
+        },
+        {
+          "ticker": "DOCN",
+          "company": "DigitalOcean",
+          "status": "held_no_new_thesis",
+          "weight_pct": 9.0,
+          "thesis": "Allocation only; high-confidence group.",
+          "concern": null
+        },
+        {
+          "ticker": "NET",
+          "company": "Cloudflare",
+          "status": "held_no_new_thesis",
+          "weight_pct": 5.0,
+          "thesis": "Allocation only; medium-confidence group.",
+          "concern": null
+        },
+        {
+          "ticker": "YOU",
+          "company": "Clear Secure",
+          "status": "held_no_new_thesis",
+          "weight_pct": 4.8,
+          "thesis": "Allocation only; medium-confidence group.",
+          "concern": null
+        },
+        {
+          "ticker": "APP",
+          "company": "AppLovin",
+          "status": "held_no_new_thesis",
+          "weight_pct": 4.4,
+          "thesis": "Allocation only; medium-confidence group.",
+          "concern": null
+        },
+        {
+          "ticker": "U",
+          "company": "Unity Software",
+          "status": "held_no_new_thesis",
+          "weight_pct": 3.4,
+          "thesis": "Allocation only; medium-confidence group.",
+          "concern": null
+        },
+        {
+          "ticker": "PENG",
+          "company": "Penguin Solutions",
+          "status": "held_no_new_thesis",
+          "weight_pct": 2.5,
+          "thesis": "Allocation only.",
+          "concern": null
+        },
+        {
+          "ticker": "KLIC",
+          "company": "Kulicke & Soffa (captioned Coolink and Soft; Coupa and SoFi)",
+          "status": "trimmed_keep_small",
+          "weight_pct": 1.1,
+          "thesis": "Trimmed 1.1% at $57.89 on November 25 to fund Semtech, whose quarter he judged stronger; still plans to keep a small position.",
+          "concern": null
+        },
+        {
+          "ticker": "SMTC",
+          "company": "Semtech",
+          "status": "restarted_starter_position",
+          "weight_pct": 1.1,
+          "thesis": "Restarted 1.1% at $92.20 on November 25, about a month after selling. Beat on revenue and margins, Q4 guide +75% above analysts, data center +158%, gross margin path toward 70%, and 'foundry capacity is not a limitation', which put him over the line while other semiconductors hit constraints. $9bn market cap attractive.",
+          "concern": "Adjusted gross margin guided down sequentially; cellular module divestiture may weigh on reported revenue and the stock; Chinese hyperscaler exposure and regulation not understood; MACOM, Astera and Credo competition; trades with semiconductors and AI names."
+        },
+        {
+          "ticker": "CHYM",
+          "company": "Chime Financial",
+          "status": "held_confidence_lowered_no_trade",
+          "weight_pct": 1.0,
+          "thesis": "Peer comparison lowered confidence: 19% adjusted EBITDA margin trails SoFi 34% and Dave 41%; slightly higher P/E and P/S than peers. Still likes the move up market to enterprise and partnerships. Not enough to sell, not adding; likely to sit at about 1%. Learned Chime left SoFi's tech platform for its own Chime Core.",
+          "concern": null
+        },
+        {
+          "ticker": "VIAV",
+          "company": "VIAVI Solutions",
+          "status": "held_no_new_thesis",
+          "weight_pct": 0.9,
+          "thesis": "Allocation only.",
+          "concern": null
+        },
+        {
+          "ticker": "ONTO",
+          "company": "Onto Innovation",
+          "status": "held_no_new_thesis",
+          "weight_pct": 0.9,
+          "thesis": "Allocation only.",
+          "concern": null
+        },
+        {
+          "ticker": "CLH",
+          "company": "Clean Harbors",
+          "status": "held_no_new_thesis",
+          "weight_pct": 0.6,
+          "thesis": "Allocation only.",
+          "concern": null
+        },
+        {
+          "ticker": "LFTO",
+          "company": "Liftoff Mobile",
+          "status": "held_no_new_thesis",
+          "weight_pct": 0.5,
+          "thesis": "Allocation only.",
+          "concern": null
+        },
+        {
+          "ticker": "SOFI",
+          "company": "SoFi Technologies",
+          "status": "watchlist_conditional_start",
+          "weight_pct": null,
+          "thesis": "Researched, not bought. 44% growth at scale, record 34% adjusted EBITDA margin, GAAP net income $241m, 3.2 run-rate P/S and trailing P/E 24 look attractive. Q4 guide is flat sequentially, which became a blocker; suspects sandbagging but wants confirmation. Likely to start if next quarter's growth exceeds 45%.",
+          "concern": "Flat Q4 guide; tech platform -24% after Chime left, raising stickiness questions; net debt about $1.1bn; analysts already model its 27% 2027 guide."
+        },
+        {
+          "ticker": "DAVE",
+          "company": "Dave Inc.",
+          "status": "watchlist_conditional_former_holding",
+          "weight_pct": null,
+          "thesis": "Sold after the Q1 2026 report; re-examined. Mixed: 46% Q4 EBITDA margin guide, 280 employees and the highest revenue per employee, but growth fell from 60%-plus to about 31% and adjusted net income declined. Would potentially consider investing if revenue growth and gross margin accelerate.",
+          "concern": "Mostly ExtraCash revenue; 3.15m monthly transacting versus 22m lifetime signups; weaker repayment hurt gross margin; DOJ matter unresolved; lowest-income customers."
+        },
+        {
+          "ticker": "WSE",
+          "company": "Wise Group (ticker as captioned)",
+          "status": "watchlist_conditional",
+          "weight_pct": null,
+          "thesis": "Strong balance sheet ($2.68bn net cash) and profitability, US business growth, country expansion. Would reconsider above 30% revenue growth; wants a few more quarters.",
+          "concern": "Only reiterated 17.5-20% guidance; reporting in halves, fiscal year and currencies complicate analysis; regulatory settlements and fines."
+        },
+        {
+          "ticker": "SRAD",
+          "company": "Sportradar Group",
+          "status": "passed_not_owned",
+          "weight_pct": null,
+          "thesis": "Prediction-market partners (Polymarket, Kalshi, Novig, Robinhood) could be large upside and valuation has fallen to 2.1 run-rate P/S, but 24% growth has no organic breakout and wants more top-line growth to revisit.",
+          "concern": "IMG Arena acquisition and World Cup contributions undisclosed; seasonality; Brazil winding down betting; sporting-outcome variability."
+        }
+      ]
+    },
+    {
+      "video_id": "n1W-TF1y6nc",
+      "date": "2026-11-22",
+      "title": "WPR's Promising New Growth Stocks - EPISODE 10",
+      "url": "https://www.youtube.com/watch?v=n1W-TF1y6nc",
+      "has_report": true,
+      "source_dir": "2026-11-22_n1W-TF1y6nc",
+      "report_path": "transcripts/2026-11-22_n1W-TF1y6nc/report.md",
+      "transcript_path": "transcripts/2026-11-22_n1W-TF1y6nc/transcript.md",
+      "evidence_path": "transcripts/2026-11-22_n1W-TF1y6nc/evidence.md",
+      "disclosed_decisions": [
+        {
+          "ticker": "ALAB",
+          "company": "Astera Labs",
+          "status": "held_oversized_no_trade",
+          "weight_pct": 20.0,
+          "thesis": "Top holding with high confidence; best two quarters in a row yet 64% below its high. Limited Nvidia-system exposure, once a critique, could help if ecosystems move away from Nvidia; products improve system efficiency rather than depending on unit volumes. Admits he may have 'rose colored glasses' and will judge it on results.",
+          "concern": null
+        },
+        {
+          "ticker": "FIGR",
+          "company": "Figure Technology",
+          "status": "trimmed",
+          "weight_pct": 18.5,
+          "thesis": "Trimmed 1% around $26 on November 18 after it reached 18.8%; no change in overall confidence. Trailing P/E 25 versus Visa's 33 while growing 86% y/y.",
+          "concern": "Possible near-term headwinds in the HELOC market and from interest rates."
+        },
+        {
+          "ticker": "LIFE",
+          "company": "Ethos Technologies",
+          "status": "held_no_new_thesis",
+          "weight_pct": 12.1,
+          "thesis": "Allocation and non-AI classification only (captioned Ether's Technologies); weight rose from 11.0% with no disclosed trade.",
+          "concern": null
+        },
+        {
+          "ticker": "SIMO",
+          "company": "Silicon Motion",
+          "status": "held_watching_nvidia_impact",
+          "weight_pct": 11.2,
+          "thesis": "Trailing P/E 14 versus Apple's 38 while growing 132% y/y. Supplies Nvidia boot drives; expects Nvidia to remain a customer but the relationship may not be a focus for Nvidia's new management; will wait for results.",
+          "concern": null
+        },
+        {
+          "ticker": "DOCN",
+          "company": "DigitalOcean",
+          "status": "added_unsized",
+          "weight_pct": 9.1,
+          "thesis": "Small addition on November 19: agentic AI platform growing incredibly fast; large-customer growth among its best metrics.",
+          "concern": null
+        },
+        {
+          "ticker": "NET",
+          "company": "Cloudflare",
+          "status": "added_unsized",
+          "weight_pct": 5.2,
+          "thesis": "Small addition on November 19 for its fast-growing agentic AI platform; not counted as non-AI but does not trade in unison with AI stocks.",
+          "concern": null
+        },
+        {
+          "ticker": "YOU",
+          "company": "Clear Secure",
+          "status": "held_no_new_thesis",
+          "weight_pct": 5.1,
+          "thesis": "Allocation and non-AI classification only.",
+          "concern": null
+        },
+        {
+          "ticker": "APP",
+          "company": "AppLovin",
+          "status": "held_no_new_thesis",
+          "weight_pct": 4.3,
+          "thesis": "Trailing P/E 23 versus Coca-Cola's 29 while growing 56% y/y and 14% q/q; cited as objectively undervalued.",
+          "concern": null
+        },
+        {
+          "ticker": "U",
+          "company": "Unity Software",
+          "status": "held_no_new_thesis",
+          "weight_pct": 3.3,
+          "thesis": "Allocation and non-AI classification only.",
+          "concern": null
+        },
+        {
+          "ticker": "PENG",
+          "company": "Penguin Solutions",
+          "status": "added_unsized",
+          "weight_pct": 2.5,
+          "thesis": "Main recipient of the November 19 Kulicke & Soffa trim: impressed by recent press releases; ClusterWare AI gaining momentum with neoclouds. It fell 15% the next day; 'my timing was not great'.",
+          "concern": null
+        },
+        {
+          "ticker": "KLIC",
+          "company": "Kulicke & Soffa",
+          "status": "trimmed_one_third",
+          "weight_pct": 2.2,
+          "thesis": "Trimmed one third late on November 19 after its pre-market report, having hesitated because the decline looked overdone. Flat guidance for a seasonally weaker quarter and a sequential memory-segment decline, although valuation had become very cheap.",
+          "concern": "Flat guidance and memory-segment decline."
+        },
+        {
+          "ticker": "CHYM",
+          "company": "Chime Financial",
+          "status": "new_starter_position",
+          "weight_pct": 1.0,
+          "thesis": "Started 1% around $32 on November 18 as a starter ('tracker position') while learning. Q3 revenue $718m (+32%) beat a raised guide; adjusted EBITDA margin 19% versus a 15-16% original guide, with 21-22% guided next; Stride Bank vertical integration; enterprise and higher-income traction. Fairly valued at a 4.4 run-rate P/S.",
+          "concern": "Interim CFO for five months; crowded space against buy-now-pay-later and banking apps; wants to compare Dave and SoFi."
+        },
+        {
+          "ticker": "VIAV",
+          "company": "VIAVI Solutions",
+          "status": "held_no_new_thesis",
+          "weight_pct": 1.0,
+          "thesis": "Allocation only.",
+          "concern": null
+        },
+        {
+          "ticker": "ONTO",
+          "company": "Onto Innovation",
+          "status": "held_no_new_thesis",
+          "weight_pct": 0.9,
+          "thesis": "Allocation only.",
+          "concern": null
+        },
+        {
+          "ticker": "CLH",
+          "company": "Clean Harbors",
+          "status": "new_starter_position",
+          "weight_pct": 0.6,
+          "thesis": "Started 0.6% around $285 on November 20 for diversification: almost completely uncorrelated with his tech stocks and stable. Growth rose to 21%, highest in years and almost all organic; net income +75%; full-year guides raised. Roughly fairly valued at a 2.1 run-rate P/S. Originally planned as this episode's pass.",
+          "concern": "Debt of $3.36bn against $517m cash, acquisitions, and less upside than he usually wants."
+        },
+        {
+          "ticker": "LFTO",
+          "company": "Liftoff Mobile",
+          "status": "trimmed",
+          "weight_pct": 0.5,
+          "thesis": "Trimmed 0.6% at $22.75 on November 20, a week after starting it.",
+          "concern": "$100k+ customers grew only 9% (396 versus 362), weak beside DigitalOcean and Cloudflare; only $249m top-end guide after $238m; management sounds more optimistic than its guidance."
+        },
+        {
+          "ticker": "AVT",
+          "company": "Avnet",
+          "status": "not_held_q4_earnings_watch",
+          "weight_pct": null,
+          "thesis": "Recounts the November 4 round trip: bought on the press release, sold the same day as the market crashed before reading the transcript. Revenue $10.7bn (+82%) and Q4 guide well above estimates; operating margin up 200 bps; seems cheap at 0.15 run-rate P/S and 5.7 run-rate P/E. Back on his Q4 earnings calendar.",
+          "concern": "Gross margin slipped to 10.02% below its prior narrow range; complex, opaque funding; backlog delinquencies rising; one third of growth from memory prices; still struggling to understand the business."
+        },
+        {
+          "ticker": "DIOD",
+          "company": "Diodes",
+          "status": "watchlist_q4_earnings_conditional_entry",
+          "weight_pct": null,
+          "thesis": "Record growth (+36%, +20% q/q), gross margin up 300 bps to 36.1%, 40% growth guided and likely beaten, run-rate P/S down to 1.7. May initiate if it beats again and gives a strong outlook at Q4 earnings; weighing it against his other deep-value semiconductors.",
+          "concern": null
+        },
+        {
+          "ticker": "TMDX",
+          "company": "TransMedics",
+          "status": "passed_not_owned",
+          "weight_pct": null,
+          "thesis": "Former holding sold after the Q3 2024 miss. Now +41% growth, profitable, strong moat and a fairly cheap 4.2 run-rate P/S, but observing from the sideline.",
+          "concern": "Weak October already flagged; a second CFO demotion suggests a 'one-man show'; slow share gains outside liver; international revenue only $6.6m after years of talk; narrow top-end guidance raise."
+        },
+        {
+          "ticker": "IREN",
+          "company": "IREN (captioned Iron)",
+          "status": "not_held_wants_clarity",
+          "weight_pct": null,
+          "thesis": "Former top-confidence position last year; needs Nvidia systems at scale and is exposed to changing Texas regulation; wants more clarity before considering it again.",
+          "concern": null
+        },
+        {
+          "ticker": "SOFI",
+          "company": "SoFi Technologies",
+          "status": "to_review_episode_11",
+          "weight_pct": null,
+          "thesis": "Chime competitor he plans to check in episode 11.",
+          "concern": null
+        },
+        {
+          "ticker": "DAVE",
+          "company": "Dave Inc.",
+          "status": "to_review",
+          "weight_pct": null,
+          "thesis": "Chime competitor whose recent earnings he plans to follow up on.",
+          "concern": null
+        }
+      ]
+    },
     {
       "video_id": "g1CB842sjSA",
       "date": "2026-11-15",
@@ -4219,6 +6573,27 @@
       ]
     },
     {
+      "video_id": "8-V3PeaBj7s",
+      "date": "2026-11-12",
+      "title": "Growth Stock FIGR Deep Dive - Earnings Q3 2026",
+      "url": "https://www.youtube.com/watch?v=8-V3PeaBj7s",
+      "has_report": true,
+      "source_dir": "2026-11-12_8-V3PeaBj7s",
+      "report_path": "transcripts/2026-11-12_8-V3PeaBj7s/report.md",
+      "transcript_path": "transcripts/2026-11-12_8-V3PeaBj7s/transcript.md",
+      "evidence_path": "transcripts/2026-11-12_8-V3PeaBj7s/evidence.md",
+      "disclosed_decisions": [
+        {
+          "ticker": "FIGR",
+          "company": "Figure Technology",
+          "status": "held_plan_to_keep_top_allocation_no_trade_disclosed",
+          "weight_pct": null,
+          "thesis": null,
+          "concern": null
+        }
+      ]
+    },
+    {
       "video_id": "Go2UN72-22Y",
       "date": "2026-11-08",
       "title": "Growth Stock Earnings Deep Dive - 9 Portfolio Reviewed In Depth",
@@ -4380,6 +6755,27 @@
           "weight_pct": null,
           "thesis": "Started 0.6% after seeing a press release with good numbers.",
           "concern": "Sold when it fell because he had not yet read the report; plans to read the report and re-evaluate."
+        }
+      ]
+    },
+    {
+      "video_id": "9I205y6nDTQ",
+      "date": "2026-11-04",
+      "title": "Growth Stock Astera Labs Reports Strong Q3 2026 Earnings",
+      "url": "https://www.youtube.com/watch?v=9I205y6nDTQ",
+      "has_report": true,
+      "source_dir": "2026-11-04_9I205y6nDTQ",
+      "report_path": "transcripts/2026-11-04_9I205y6nDTQ/report.md",
+      "transcript_path": "transcripts/2026-11-04_9I205y6nDTQ/transcript.md",
+      "evidence_path": "transcripts/2026-11-04_9I205y6nDTQ/evidence.md",
+      "disclosed_decisions": [
+        {
+          "ticker": "ALAB",
+          "company": "Astera Labs",
+          "status": "held_earnings_review_no_trade_disclosed",
+          "weight_pct": null,
+          "thesis": null,
+          "concern": null
         }
       ]
     },
