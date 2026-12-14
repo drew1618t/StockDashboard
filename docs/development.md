@@ -125,6 +125,8 @@ powershell -ExecutionPolicy Bypass -File scripts\deploy-pi.ps1
 
 The target is configured in `deploy/pi-target.json`. The current target is the `portfolio-viz`
 service on the Raspberry Pi at `/home/andrew/StockDashboard`, deploying the `main` branch.
+`ssh` is the alias `Pi-Home` from `~/.ssh/config` (user, current LAN address, and pinned host key
+alias), so a Pi address change only needs updating there.
 
 The script SSHes to the Pi and runs the deploy from the remote checkout:
 
